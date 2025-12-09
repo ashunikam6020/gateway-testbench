@@ -1,0 +1,112 @@
+/**
+ * Module dependencies.
+ */
+
+var app = require('../app');
+var debug = require('debug')('gateway-testbench:server');
+var http = require('http');
+
+/**
+ * Create HTTP server.
+ */
+var server = http.createServer(app);
+
+const { Server } = require('socket.io');
+const webSocketio = new Server(server, {
+  cors: {
+    origin: '*',
+    methods: ['GET', 'POST'],
+    allowedHeaders: ['my-custom-header'],
+    credentials: true
+  }
+});
+
+var port = normalizePort(process.env.PORT || '3000');
+app.set('port', port);
+
+/**
+ * Socket Handler
+ */
+var socket = require('../routes/wsserver');
+
+/**
+ * SerialPort for listing COM ports
+ */
+const { SerialPort } = require('serialport');
+
+/**
+ * Websocket connection
+ */
+webSocketio.on('connection', (websocket) => {
+  console.log("Client Connected:", websocket.id);
+
+  // your event logic
+  socket.ProcessSocket(websocket);
+});
+
+/**
+ * 🔥 LIVE COM-PORT SCAN: Sends ports to UI every 1 sec
+ */
+setInterval(async () => {
+  try {
+    const portList = await SerialPort.list();
+
+    webSocketio.emit("live_ports", JSON.stringify({
+      ports: portList.map(p => p.path)
+    }));
+
+  } catch (err) {
+    console.error("Error listing COM ports:", err);
+  }
+}, 1000);
+
+
+/**
+ * Start Server
+ */
+server.listen(port);
+server.on('error', onError);
+server.on('listening', onListening);
+
+/**
+ * Normalize port into number or false.
+ */
+function normalizePort(val) {
+  var port = parseInt(val, 10);
+  if (isNaN(port)) return val;
+  if (port >= 0) return port;
+  return false;
+}
+
+/**
+ * HTTP Server Error Handler
+ */
+function onError(error) {
+  if (error.syscall !== 'listen') throw error;
+
+  var bind = typeof port === 'string'
+    ? 'Pipe ' + port
+    : 'Port ' + port;
+
+  switch (error.code) {
+    case 'EACCES':
+      console.error(bind + ' requires elevated privileges');
+      process.exit(1);
+    case 'EADDRINUSE':
+      console.error(bind + ' is already in use');
+      process.exit(1);
+    default:
+      throw error;
+  }
+}
+
+/**
+ * HTTP Listening Event
+ */
+function onListening() {
+  var addr = server.address();
+  var bind = typeof addr === 'string'
+    ? 'pipe ' + addr
+    : 'port ' + addr.port;
+  debug('Listening on ' + bind);
+}

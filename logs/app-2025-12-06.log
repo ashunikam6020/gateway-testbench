@@ -1,0 +1,1711 @@
+2025-12-06 05:39:16.371 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 05:39:16.613 error: scanner Port Error: Port is not open
+2025-12-06 05:39:18.622 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 05:39:18.623 error: scanner Port Error: Port is not open
+2025-12-06 05:39:20.626 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 05:39:20.626 error: scanner Port Error: Port is not open
+2025-12-06 05:39:22.633 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 05:39:22.633 error: scanner Port Error: Port is not open
+2025-12-06 11:00:34.505 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:34.510 error: scanner Port Error: Port is not open
+2025-12-06 11:00:36.566 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:36.611 error: scanner Port Error: Port is not open
+2025-12-06 11:00:38.430 info: New Client Connected : t4JYKopjXJ_bAQQ-AAAF
+2025-12-06 11:00:38.438 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 11:00:38.620 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:38.624 error: scanner Port Error: Port is not open
+2025-12-06 11:00:38.650 info: Event : test , Message : {"test":"ok"}
+2025-12-06 11:00:40.626 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:40.627 error: scanner Port Error: Port is not open
+2025-12-06 11:00:42.642 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:42.651 error: scanner Port Error: Port is not open
+2025-12-06 11:00:44.663 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:44.664 error: scanner Port Error: Port is not open
+2025-12-06 11:00:46.675 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:46.676 error: scanner Port Error: Port is not open
+2025-12-06 11:00:48.690 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:48.691 error: scanner Port Error: Port is not open
+2025-12-06 11:00:50.706 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:50.707 error: scanner Port Error: Port is not open
+2025-12-06 11:00:52.715 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:52.716 error: scanner Port Error: Port is not open
+2025-12-06 11:00:54.727 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:54.727 error: scanner Port Error: Port is not open
+2025-12-06 11:00:56.742 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:56.742 error: scanner Port Error: Port is not open
+2025-12-06 11:00:58.746 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:00:58.746 error: scanner Port Error: Port is not open
+2025-12-06 11:01:00.750 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:01:00.751 error: scanner Port Error: Port is not open
+2025-12-06 11:01:02.752 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:01:02.753 error: scanner Port Error: Port is not open
+2025-12-06 11:01:04.761 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:01:04.762 error: scanner Port Error: Port is not open
+2025-12-06 11:01:06.775 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:01:06.775 error: scanner Port Error: Port is not open
+2025-12-06 11:01:08.791 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:01:08.792 error: scanner Port Error: Port is not open
+2025-12-06 11:01:10.807 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:01:10.808 error: scanner Port Error: Port is not open
+2025-12-06 11:02:31.254 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:31.259 error: scanner Port Error: Port is not open
+2025-12-06 11:02:33.269 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:33.301 error: scanner Port Error: Port is not open
+2025-12-06 11:02:35.300 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:35.303 error: scanner Port Error: Port is not open
+2025-12-06 11:02:35.600 info: New Client Connected : pEzuSZngdwzsvUkyAAAB
+2025-12-06 11:02:35.617 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 11:02:35.622 info: Event : test , Message : {"test":"ok"}
+2025-12-06 11:02:37.307 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:37.308 error: scanner Port Error: Port is not open
+2025-12-06 11:02:39.319 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:39.321 error: scanner Port Error: Port is not open
+2025-12-06 11:02:41.333 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:41.335 error: scanner Port Error: Port is not open
+2025-12-06 11:02:43.337 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:43.339 error: scanner Port Error: Port is not open
+2025-12-06 11:02:45.353 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:45.354 error: scanner Port Error: Port is not open
+2025-12-06 11:02:47.366 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:47.367 error: scanner Port Error: Port is not open
+2025-12-06 11:02:49.372 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:49.373 error: scanner Port Error: Port is not open
+2025-12-06 11:02:51.379 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:51.380 error: scanner Port Error: Port is not open
+2025-12-06 11:02:53.387 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:53.389 error: scanner Port Error: Port is not open
+2025-12-06 11:02:55.398 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:55.401 error: scanner Port Error: Port is not open
+2025-12-06 11:02:57.414 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:57.415 error: scanner Port Error: Port is not open
+2025-12-06 11:02:59.426 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 11:02:59.427 error: scanner Port Error: Port is not open
+2025-12-06 15:18:39.030 error: Error reading settings: ReferenceError: RkkkkkkeadlineParser is not defined
+2025-12-06 15:18:41.853 info: New Client Connected : mqHAOQGXCVJ_z8tPAAAB
+2025-12-06 15:18:41.865 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:18:41.887 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.889 error: scanner: Port is not open.
+2025-12-06 15:18:41.901 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.902 error: scanner: Port is not open.
+2025-12-06 15:18:41.904 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.904 error: scanner: Port is not open.
+2025-12-06 15:18:41.905 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.906 error: scanner: Port is not open.
+2025-12-06 15:18:41.907 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.907 error: scanner: Port is not open.
+2025-12-06 15:18:41.909 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.909 error: scanner: Port is not open.
+2025-12-06 15:18:41.910 info: Event : command , Message : {"button":"output"}
+2025-12-06 15:18:41.911 error: scanner: Port is not open.
+2025-12-06 15:18:41.913 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:18:43.664 info: New Client Connected : 8JjemyM31iGyHKoSAAAD
+2025-12-06 15:18:43.676 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:18:43.683 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:18:59.307 info: New Client Connected : i08ObDozyteaLxEZAAAF
+2025-12-06 15:18:59.317 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:18:59.324 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:19:09.271 info: New Client Connected : oraUYMU7YWL4fkSOAAAH
+2025-12-06 15:19:09.289 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:19:09.290 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:19:47.700 error: Error reading settings: ReferenceError: RkkkkkkeadlineParser is not defined
+2025-12-06 15:19:47.761 info: New Client Connected : FMCLmRL-hRNrzoUKAAAB
+2025-12-06 15:19:47.778 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 15:19:47.783 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:19:48.183 info: New Client Connected : qzmo3OFgcFdEwv0rAAAD
+2025-12-06 15:19:48.191 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 15:19:48.197 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:19:58.339 error: Error reading settings: ReferenceError: RkkkkkkeadlineParser is not defined
+2025-12-06 15:19:59.212 info: New Client Connected : -XFzKAUpa1HtEmhZAAAB
+2025-12-06 15:19:59.235 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:19:59.240 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 15:20:00.182 info: New Client Connected : vz-gvxYXmwUbF6u5AAAD
+2025-12-06 15:20:00.191 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 15:20:00.201 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:20:13.762 info: New Client Connected : Qfzkn3k8uzv2hGxBAAAF
+2025-12-06 15:20:13.773 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:20:13.780 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:23:46.352 info: New Client Connected : C4eNGQWMDffDZzMTAAAH
+2025-12-06 15:23:46.364 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:23:46.370 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:23:46.887 info: New Client Connected : h0dq0teOS8NE3sNnAAAJ
+2025-12-06 15:23:46.905 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:23:46.907 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:23:47.031 info: New Client Connected : 6eaxtsRbU5TUCjnEAAAL
+2025-12-06 15:23:47.043 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:23:47.048 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:23:47.192 info: New Client Connected : QCmnsMwwIugKfmBnAAAN
+2025-12-06 15:23:47.203 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:23:47.208 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:23:47.409 info: New Client Connected : fIXSSIPRMw-q-XXbAAAP
+2025-12-06 15:23:47.420 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:23:47.423 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:23:49.406 info: Event : command , Message : {"button":"rs485"}
+2025-12-06 15:23:49.407 error: scanner: Port is not open.
+2025-12-06 15:23:49.621 info: Event : command , Message : {"button":"rs485"}
+2025-12-06 15:23:49.622 error: scanner: Port is not open.
+2025-12-06 15:23:50.849 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:23:50.850 error: scanner: Port is not open.
+2025-12-06 15:23:51.034 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:23:51.035 error: scanner: Port is not open.
+2025-12-06 15:23:51.262 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:23:51.263 error: scanner: Port is not open.
+2025-12-06 15:26:08.004 error: Error reading settings: ReferenceError: RkkkkkkeadlineParser is not defined
+2025-12-06 15:26:08.191 info: New Client Connected : OblcS0sS2sUYdKwHAAAC
+2025-12-06 15:26:08.204 info: New Client Connected : Un2VwIRgSglOeul9AAAD
+2025-12-06 15:26:08.217 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:26:08.222 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:26:08.224 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:26:08.231 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:31:48.650 error: Error reading settings: ReferenceError: RkkkkkeadlineParser is not defined
+2025-12-06 15:31:49.204 info: New Client Connected : WTHSJdmzNJnN4-imAAAC
+2025-12-06 15:31:49.224 info: New Client Connected : G173X4pzjp8Xlzk9AAAD
+2025-12-06 15:31:49.229 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:31:49.234 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:31:49.242 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:31:49.246 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:32:10.639 error: Error reading settings: ReferenceError: lineParser is not defined
+2025-12-06 15:32:11.221 info: New Client Connected : r4fvAZwGeKw98_hKAAAC
+2025-12-06 15:32:11.229 info: New Client Connected : lcR6sqvqd_YtJZDMAAAD
+2025-12-06 15:32:11.252 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:32:11.255 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:32:11.259 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:32:11.267 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:32:15.333 info: scanner:COM8: Port Opened
+2025-12-06 15:32:15.338 info: UI Notified: COM8 connected
+2025-12-06 15:32:16.213 info: New Client Connected : l5bYhPVfqoKmD_KtAAAC
+2025-12-06 15:32:16.231 info: New Client Connected : HKY-xg1oil3wKKfKAAAD
+2025-12-06 15:32:16.237 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:32:16.247 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:32:16.249 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:32:16.253 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:32:23.530 info: New Client Connected : 5o1NZz_ZMQDVOC7gAAAF
+2025-12-06 15:32:23.545 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:32:23.548 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:32:26.050 info: scanner:COM8: Port Closed
+2025-12-06 15:32:26.055 info: UI Notified: COM8 disconnected
+2025-12-06 15:32:28.096 info: scanner:COM8: Port Opened
+2025-12-06 15:32:28.100 info: UI Notified: COM8 connected
+2025-12-06 15:32:44.328 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:32:44.331 info: scanner Port Write Success: $,wifi,1,#
+2025-12-06 15:32:58.065 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:32:58.068 info: scanner Port Write Success: $,wifi,1,#
+2025-12-06 15:33:09.806 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:33:09.809 info: scanner Port Write Success: $,wifi,1,#
+2025-12-06 15:33:10.026 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:33:10.029 info: scanner Port Write Success: $,wifi,1,#
+2025-12-06 15:33:35.449 info: scanner Port Data: ....................................................................................................$,WIFI,2,FAIL, ERROR CODE - 6,
+2025-12-06 15:33:35.451 info: Serial Data Received: ....................................................................................................$,WIFI,2,FAIL, ERROR CODE - 6,
+2025-12-06 15:33:52.928 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:33:52.931 info: scanner Port Write Success: $,wifi,1,#
+2025-12-06 15:34:15.003 info: scanner Port Data: 
+............................................................................
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 15:34:15.004 info: Serial Data Received: ............................................................................
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 15:34:15.506 info: scanner Port Data: 
+$,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:34:15.507 info: Serial Data Received: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:34:15.512 info: scanner Port Data: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:34:15.512 info: Serial Data Received: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:34:15.516 info: scanner Port Data: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:34:15.516 info: Serial Data Received: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:37:01.847 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:37:01.850 info: scanner Port Write Success: $,wifi,1,#
+2025-12-06 15:37:01.857 info: scanner Port Data: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:37:01.858 info: Serial Data Received: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 15:39:16.364 info: scanner:COM8: Port Opened
+2025-12-06 15:39:16.370 info: UI Notified: COM8 connected
+2025-12-06 15:39:16.475 info: New Client Connected : aQPOSPx3aro_51GGAAAB
+2025-12-06 15:39:16.494 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:39:16.501 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:39:17.183 info: New Client Connected : zfMnvME7K_aRBWy9AAAD
+2025-12-06 15:39:17.194 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:39:17.197 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:39:20.768 info: New Client Connected : MDyMgHoPF0-A89cOAAAF
+2025-12-06 15:39:20.792 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:39:20.796 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:39:21.923 info: scanner:COM8: Port Closed
+2025-12-06 15:39:21.929 info: UI Notified: COM8 disconnected
+2025-12-06 15:39:23.953 info: scanner:COM8: Port Opened
+2025-12-06 15:39:23.956 info: UI Notified: COM8 connected
+2025-12-06 15:39:26.181 info: Event : command , Message : {"button":"wifi"}
+2025-12-06 15:39:26.183 warn: Unknown Button Pressed: wifi
+2025-12-06 15:44:15.021 info: scanner:COM8: Port Closed
+2025-12-06 15:44:15.153 info: UI Notified: COM8 disconnected
+2025-12-06 15:44:17.140 info: New Client Connected : hQWJ-lpDQra6HxbHAAAI
+2025-12-06 15:44:17.147 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:44:17.161 info: New Client Connected : ikxAuSLGv-xGZjCQAAAJ
+2025-12-06 15:44:17.168 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:44:17.203 info: scanner:COM8: Port Opened
+2025-12-06 15:44:17.220 info: UI Notified: COM8 connected
+2025-12-06 15:44:17.272 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:44:17.273 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:44:23.113 info: scanner:COM8: Port Opened
+2025-12-06 15:44:23.119 info: UI Notified: COM8 connected
+2025-12-06 15:44:23.202 info: New Client Connected : LcQQEkEjfG4CZ-8zAAAC
+2025-12-06 15:44:23.216 info: New Client Connected : dUfD3DpIQ-wSUN9nAAAD
+2025-12-06 15:44:23.221 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:44:23.229 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:44:23.230 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:44:23.236 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:45:13.000 info: scanner:COM8: Port Opened
+2025-12-06 15:45:13.005 info: UI Notified: COM8 connected
+2025-12-06 15:45:13.219 info: New Client Connected : xTuNfDw-YHHUPR-PAAAC
+2025-12-06 15:45:13.235 info: New Client Connected : MM5Au8ozHyYmMYy8AAAD
+2025-12-06 15:45:13.241 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:45:13.249 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:45:13.251 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:45:13.257 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:45:17.433 info: scanner:COM8: Port Closed
+2025-12-06 15:45:17.436 info: UI Notified: COM8 disconnected
+2025-12-06 15:45:19.450 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 15:45:19.451 error: scanner Port Error: Port is not open
+2025-12-06 15:45:21.481 info: scanner:COM8: Port Opened
+2025-12-06 15:45:21.484 info: UI Notified: COM8 connected
+2025-12-06 15:45:21.642 info: scanner:COM8: Port Closed
+2025-12-06 15:45:21.645 info: UI Notified: COM8 disconnected
+2025-12-06 15:45:23.654 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 15:45:23.655 error: scanner Port Error: Port is not open
+2025-12-06 15:45:24.624 info: New Client Connected : -3V66_vIzBoi03_FAAAF
+2025-12-06 15:45:24.635 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 15:45:24.641 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:45:25.661 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 15:45:25.662 error: scanner Port Error: Port is not open
+2025-12-06 15:45:27.692 info: scanner:COM8: Port Opened
+2025-12-06 15:45:27.696 info: UI Notified: COM8 connected
+2025-12-06 15:45:30.701 info: Event : command , Message : {"button":"rgb"}
+2025-12-06 15:45:30.704 info: scanner Port Write Success: $,rgb,1,#
+2025-12-06 15:45:32.309 info: scanner Port Data: $,RGB,1,PASS,
+2025-12-06 15:45:32.311 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 15:52:05.455 info: scanner:COM8: Port Closed
+2025-12-06 15:52:05.500 info: UI Notified: COM8 disconnected
+2025-12-06 15:52:07.578 info: scanner:COM8: Port Opened
+2025-12-06 15:52:07.726 info: UI Notified: COM8 connected
+2025-12-06 15:52:09.652 info: New Client Connected : Yf2CBrJUdYxgy_07AAAI
+2025-12-06 15:52:09.665 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:52:09.681 info: New Client Connected : UYwJ2Mdr1OgXziTDAAAJ
+2025-12-06 15:52:09.697 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 15:52:09.826 info: Event : test , Message : {"test":"ok"}
+2025-12-06 15:52:09.872 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:10:17.350 info: scanner:COM8: Port Closed
+2025-12-06 16:10:17.375 info: UI Notified: COM8 disconnected
+2025-12-06 16:10:19.420 info: scanner:COM8: Port Opened
+2025-12-06 16:10:19.606 info: UI Notified: COM8 connected
+2025-12-06 16:10:20.056 info: New Client Connected : 1khlxwoBswD6XnD0AAAM
+2025-12-06 16:10:20.135 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:10:21.261 info: New Client Connected : eMJJ7KDtyz31mXG4AAAN
+2025-12-06 16:10:21.273 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:10:21.387 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:10:21.448 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:28:13.623 info: scanner:COM8: Port Closed
+2025-12-06 16:28:13.639 info: UI Notified: COM8 disconnected
+2025-12-06 16:28:15.671 info: scanner:COM8: Port Opened
+2025-12-06 16:28:15.812 info: UI Notified: COM8 connected
+2025-12-06 16:29:48.539 info: New Client Connected : 9LH-xlj4g1hboJ8wAAAS
+2025-12-06 16:29:48.545 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:29:48.567 info: New Client Connected : Ca6deLlX3of34IXvAAAT
+2025-12-06 16:29:48.573 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:29:48.590 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:29:48.591 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:29:48.791 info: scanner:COM8: Port Closed
+2025-12-06 16:29:48.826 info: UI Notified: COM8 disconnected
+2025-12-06 16:29:50.872 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:29:50.877 error: scanner Port Error: Port is not open
+2025-12-06 16:29:52.885 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:29:52.886 error: scanner Port Error: Port is not open
+2025-12-06 16:29:54.891 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:29:54.892 error: scanner Port Error: Port is not open
+2025-12-06 16:29:56.900 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:29:56.901 error: scanner Port Error: Port is not open
+2025-12-06 16:29:58.900 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:29:58.901 error: scanner Port Error: Port is not open
+2025-12-06 16:30:00.906 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:00.906 error: scanner Port Error: Port is not open
+2025-12-06 16:30:02.915 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:02.916 error: scanner Port Error: Port is not open
+2025-12-06 16:30:04.917 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:04.917 error: scanner Port Error: Port is not open
+2025-12-06 16:30:06.932 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:06.933 error: scanner Port Error: Port is not open
+2025-12-06 16:30:08.938 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:08.939 error: scanner Port Error: Port is not open
+2025-12-06 16:30:10.947 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:10.948 error: scanner Port Error: Port is not open
+2025-12-06 16:30:12.958 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:12.958 error: scanner Port Error: Port is not open
+2025-12-06 16:30:14.961 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:14.961 error: scanner Port Error: Port is not open
+2025-12-06 16:30:16.965 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:16.965 error: scanner Port Error: Port is not open
+2025-12-06 16:30:18.972 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:18.973 error: scanner Port Error: Port is not open
+2025-12-06 16:30:20.976 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:20.977 error: scanner Port Error: Port is not open
+2025-12-06 16:30:22.983 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:22.983 error: scanner Port Error: Port is not open
+2025-12-06 16:30:24.984 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:24.985 error: scanner Port Error: Port is not open
+2025-12-06 16:30:26.988 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:26.988 error: scanner Port Error: Port is not open
+2025-12-06 16:30:28.993 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:28.993 error: scanner Port Error: Port is not open
+2025-12-06 16:30:30.995 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:30.996 error: scanner Port Error: Port is not open
+2025-12-06 16:30:33.005 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:33.005 error: scanner Port Error: Port is not open
+2025-12-06 16:30:35.014 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:35.014 error: scanner Port Error: Port is not open
+2025-12-06 16:30:37.017 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:37.017 error: scanner Port Error: Port is not open
+2025-12-06 16:30:39.031 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:39.032 error: scanner Port Error: Port is not open
+2025-12-06 16:30:41.032 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:41.032 error: scanner Port Error: Port is not open
+2025-12-06 16:30:43.046 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:43.047 error: scanner Port Error: Port is not open
+2025-12-06 16:30:45.053 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:45.053 error: scanner Port Error: Port is not open
+2025-12-06 16:30:47.065 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:47.065 error: scanner Port Error: Port is not open
+2025-12-06 16:30:49.077 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:49.078 error: scanner Port Error: Port is not open
+2025-12-06 16:30:51.092 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:51.093 error: scanner Port Error: Port is not open
+2025-12-06 16:30:53.095 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:53.096 error: scanner Port Error: Port is not open
+2025-12-06 16:30:55.108 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:55.109 error: scanner Port Error: Port is not open
+2025-12-06 16:30:57.117 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:57.118 error: scanner Port Error: Port is not open
+2025-12-06 16:30:59.125 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:30:59.126 error: scanner Port Error: Port is not open
+2025-12-06 16:31:01.136 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:01.137 error: scanner Port Error: Port is not open
+2025-12-06 16:31:03.138 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:03.139 error: scanner Port Error: Port is not open
+2025-12-06 16:31:05.143 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:05.143 error: scanner Port Error: Port is not open
+2025-12-06 16:31:07.151 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:07.151 error: scanner Port Error: Port is not open
+2025-12-06 16:31:09.164 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:09.164 error: scanner Port Error: Port is not open
+2025-12-06 16:31:11.169 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:11.170 error: scanner Port Error: Port is not open
+2025-12-06 16:31:13.183 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:13.183 error: scanner Port Error: Port is not open
+2025-12-06 16:31:15.194 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:15.194 error: scanner Port Error: Port is not open
+2025-12-06 16:31:17.204 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:31:17.205 error: scanner Port Error: Port is not open
+2025-12-06 16:53:58.078 info: scanner:COM8: Port Opened
+2025-12-06 16:53:58.083 info: UI Notified: COM8 connected
+2025-12-06 16:54:00.919 info: New Client Connected : gNhkjbrs8dZS3P6CAAAB
+2025-12-06 16:54:00.938 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:54:00.944 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:54:02.576 info: New Client Connected : P8NlMHJ6Vv8oy85GAAAD
+2025-12-06 16:54:02.595 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:54:02.600 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:54:03.505 info: New Client Connected : 30FdY54SNNoYMjHuAAAF
+2025-12-06 16:54:03.514 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:54:03.518 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:54:06.740 info: scanner:COM8: Port Closed
+2025-12-06 16:54:06.753 info: UI Notified: COM8 disconnected
+2025-12-06 16:54:08.770 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:54:08.772 error: scanner Port Error: Port is not open
+2025-12-06 16:54:10.799 info: scanner:COM8: Port Opened
+2025-12-06 16:54:10.802 info: UI Notified: COM8 connected
+2025-12-06 16:54:24.634 info: New Client Connected : NUC51-cwUHLhAclQAAAH
+2025-12-06 16:54:24.643 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:54:24.648 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:55:08.867 info: scanner:COM8: Port Opened
+2025-12-06 16:55:08.872 info: UI Notified: COM8 connected
+2025-12-06 16:55:09.035 info: New Client Connected : tGeaz2MgHFB6IilbAAAC
+2025-12-06 16:55:09.051 info: New Client Connected : hleVbsaKrelP0mgAAAAD
+2025-12-06 16:55:09.062 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:55:09.064 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 16:55:09.068 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:55:09.072 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:55:29.404 info: scanner:COM8: Port Closed
+2025-12-06 16:55:29.412 info: UI Notified: COM8 disconnected
+2025-12-06 16:55:31.422 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:31.424 error: scanner Port Error: Port is not open
+2025-12-06 16:55:33.427 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:33.428 error: scanner Port Error: Port is not open
+2025-12-06 16:55:35.440 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:35.441 error: scanner Port Error: Port is not open
+2025-12-06 16:55:43.692 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:43.698 error: scanner Port Error: Port is not open
+2025-12-06 16:55:43.806 info: New Client Connected : p3yG8IZfT7GahkjJAAAC
+2025-12-06 16:55:43.822 info: New Client Connected : GxFUw7K9MY-1gq5dAAAD
+2025-12-06 16:55:43.832 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:55:43.837 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 16:55:43.839 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 16:55:43.842 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:55:45.699 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:45.702 error: scanner Port Error: Port is not open
+2025-12-06 16:55:47.714 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:47.716 error: scanner Port Error: Port is not open
+2025-12-06 16:55:49.724 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:49.725 error: scanner Port Error: Port is not open
+2025-12-06 16:55:55.795 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:55.799 error: scanner Port Error: Port is not open
+2025-12-06 16:55:56.532 info: New Client Connected : 7a5lYj3b9CjhxxCwAAAB
+2025-12-06 16:55:56.550 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 16:55:56.557 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:55:57.522 info: New Client Connected : B727IsAb6WPC-nhQAAAD
+2025-12-06 16:55:57.531 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 16:55:57.535 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:55:57.809 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:57.811 error: scanner Port Error: Port is not open
+2025-12-06 16:55:59.816 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:55:59.818 error: scanner Port Error: Port is not open
+2025-12-06 16:56:01.826 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:01.827 error: scanner Port Error: Port is not open
+2025-12-06 16:56:03.828 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:03.829 error: scanner Port Error: Port is not open
+2025-12-06 16:56:05.836 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:05.837 error: scanner Port Error: Port is not open
+2025-12-06 16:56:07.843 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:07.844 error: scanner Port Error: Port is not open
+2025-12-06 16:56:09.847 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:09.848 error: scanner Port Error: Port is not open
+2025-12-06 16:56:11.860 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:11.861 error: scanner Port Error: Port is not open
+2025-12-06 16:56:13.867 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:13.868 error: scanner Port Error: Port is not open
+2025-12-06 16:56:15.878 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:15.879 error: scanner Port Error: Port is not open
+2025-12-06 16:56:17.879 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:17.880 error: scanner Port Error: Port is not open
+2025-12-06 16:56:19.888 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:19.889 error: scanner Port Error: Port is not open
+2025-12-06 16:56:21.900 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:21.901 error: scanner Port Error: Port is not open
+2025-12-06 16:56:23.906 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:23.907 error: scanner Port Error: Port is not open
+2025-12-06 16:56:25.909 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:25.911 error: scanner Port Error: Port is not open
+2025-12-06 16:56:27.914 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:27.915 error: scanner Port Error: Port is not open
+2025-12-06 16:56:29.921 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:29.923 error: scanner Port Error: Port is not open
+2025-12-06 16:56:31.935 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:31.936 error: scanner Port Error: Port is not open
+2025-12-06 16:56:33.940 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:33.941 error: scanner Port Error: Port is not open
+2025-12-06 16:56:35.955 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:35.956 error: scanner Port Error: Port is not open
+2025-12-06 16:56:37.961 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:37.963 error: scanner Port Error: Port is not open
+2025-12-06 16:56:39.971 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:39.973 error: scanner Port Error: Port is not open
+2025-12-06 16:56:45.528 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:45.532 error: scanner Port Error: Port is not open
+2025-12-06 16:56:46.540 info: New Client Connected : Fsmsahyu0UHXqjtuAAAB
+2025-12-06 16:56:46.561 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 16:56:46.567 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:56:47.514 info: New Client Connected : JfUarvGmIBWKPu-lAAAD
+2025-12-06 16:56:47.525 info: Event : test , Message : {"test":"ok"}
+2025-12-06 16:56:47.529 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 16:56:47.532 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:47.534 error: scanner Port Error: Port is not open
+2025-12-06 16:56:49.550 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 16:56:49.551 error: scanner Port Error: Port is not open
+2025-12-06 16:56:51.578 info: scanner:COM8: Port Opened
+2025-12-06 16:56:51.581 info: UI Notified: COM8 connected
+2025-12-06 16:57:14.761 info: Event : command , Message : {"button":"rgb"}
+2025-12-06 16:57:14.765 info: scanner Port Write Success: $,rgb,1,#
+2025-12-06 16:57:16.371 info: scanner Port Data: $,RGB,1,PASS,
+2025-12-06 16:57:16.372 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 16:57:34.167 info: Event : command , Message : {"button":"all"}
+2025-12-06 16:57:34.170 info: scanner Port Write Success: $,all,1,#
+2025-12-06 16:57:35.775 info: scanner Port Data: 
+$,RGB,1,PASS,
+2025-12-06 16:57:35.776 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 16:57:38.344 info: scanner Port Data: 
+...
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 16:57:38.345 info: Serial Data Received: ...
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 16:57:38.872 info: scanner Port Data: 
+$,MQTT,1,PASS,
+2025-12-06 16:57:38.874 info: Serial Data Received: $,MQTT,1,PASS,
+2025-12-06 16:57:45.699 info: scanner Port Data: 
+$,RTC,1,PASS,
+2025-12-06 16:57:45.699 info: Serial Data Received: $,RTC,1,PASS,
+2025-12-06 16:57:46.759 info: scanner Port Data: 
+$,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 16:57:46.760 info: Serial Data Received: $,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 16:57:46.763 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 16:57:46.764 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 16:57:46.770 info: scanner Port Data: 
+$,PCF1,1,PASS,
+2025-12-06 16:57:46.771 info: Serial Data Received: $,PCF1,1,PASS,
+2025-12-06 16:57:46.869 info: scanner Port Data: 
+$,PCF2,1,PASS,
+2025-12-06 16:57:46.870 info: Serial Data Received: $,PCF2,1,PASS,
+2025-12-06 16:58:16.974 info: scanner Port Data: 
+$,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:16.975 info: Serial Data Received: $,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:16.980 info: scanner Port Data: 
+$,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:16.981 info: Serial Data Received: $,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:16.986 info: scanner Port Data: 
+$,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:16.987 info: Serial Data Received: $,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:16.998 info: scanner Port Data: 
+$,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.004 info: Serial Data Received: $,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.007 info: scanner Port Data: 
+$,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.019 info: Serial Data Received: $,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.033 info: scanner Port Data: 
+$,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.035 info: Serial Data Received: $,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.036 info: scanner Port Data: 
+$,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.036 info: Serial Data Received: $,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.038 info: scanner Port Data: 
+$,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.080 info: Serial Data Received: $,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 16:58:17.203 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 16:58:17.203 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 16:58:17.604 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 16:58:17.605 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 16:58:18.005 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 16:58:18.006 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 16:58:18.407 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 16:58:18.408 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 16:58:18.807 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 16:58:18.808 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 16:58:19.209 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 16:58:19.210 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 16:58:19.609 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 16:58:19.610 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 16:58:20.010 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 16:58:20.011 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 16:58:36.918 info: Event : command , Message : {"button":"pcf3"}
+2025-12-06 16:58:36.920 info: scanner Port Write Success: $,pcf3,1,#
+2025-12-06 16:58:36.926 info: scanner Port Data: 
+$,PCF3,1,INVALID COMMAND,
+2025-12-06 16:58:36.929 info: Serial Data Received: $,PCF3,1,INVALID COMMAND,
+2025-12-06 16:58:39.890 info: Event : command , Message : {"button":"output"}
+2025-12-06 16:58:39.893 info: scanner Port Write Success: $,output,1,#
+2025-12-06 16:58:40.099 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 16:58:40.100 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 16:58:40.500 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 16:58:40.501 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 16:58:40.901 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 16:58:40.902 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 16:58:41.302 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 16:58:41.303 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 16:58:41.703 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 16:58:41.704 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 16:58:42.103 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 16:58:42.104 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 16:58:42.505 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 16:58:42.506 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 16:58:42.906 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 16:58:42.907 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 16:58:44.974 info: Event : command , Message : {"button":"rs485"}
+2025-12-06 16:58:44.977 info: scanner Port Write Success: $,rs485,1,#
+2025-12-06 16:58:44.983 info: scanner Port Data: 
+$,RS485,1,INVALID COMMAND,
+2025-12-06 16:58:44.984 info: Serial Data Received: $,RS485,1,INVALID COMMAND,
+2025-12-06 16:58:47.268 info: Event : command , Message : {"button":"rs232"}
+2025-12-06 16:58:47.270 info: scanner Port Write Success: $,rs232,1,#
+2025-12-06 16:58:47.277 info: scanner Port Data: 
+$,RS232,1,INVALID COMMAND,
+2025-12-06 16:58:47.279 info: Serial Data Received: $,RS232,1,INVALID COMMAND,
+2025-12-06 16:58:49.309 info: Event : command , Message : {"button":"ws"}
+2025-12-06 16:58:49.312 info: scanner Port Write Success: $,ws,1,#
+2025-12-06 16:58:49.317 info: scanner Port Data: 
+$,WS,1,INVALID COMMAND,
+2025-12-06 16:58:49.318 info: Serial Data Received: $,WS,1,INVALID COMMAND,
+2025-12-06 17:01:54.684 info: scanner:COM8: Port Opened
+2025-12-06 17:01:54.688 info: UI Notified: COM8 connected
+2025-12-06 17:01:54.784 info: New Client Connected : wStqhxWI2ff25g46AAAC
+2025-12-06 17:01:54.799 info: New Client Connected : 472nNZJfsRsvwDYVAAAD
+2025-12-06 17:01:54.804 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:01:54.811 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:01:54.814 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:01:54.825 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:05.658 info: scanner:COM8: Port Opened
+2025-12-06 17:03:05.663 info: UI Notified: COM8 connected
+2025-12-06 17:03:05.804 info: New Client Connected : LKcXeIy9WZ4SLFjYAAAB
+2025-12-06 17:03:05.821 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:05.824 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:06.520 info: New Client Connected : FSr09iXKRA015AajAAAD
+2025-12-06 17:03:06.529 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:06.539 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:08.278 info: scanner:COM8: Port Opened
+2025-12-06 17:03:08.283 info: UI Notified: COM8 connected
+2025-12-06 17:03:08.533 info: New Client Connected : Obene5_QDIu4MVS_AAAC
+2025-12-06 17:03:08.548 info: New Client Connected : tt4z_lkYQ8zdgrRMAAAD
+2025-12-06 17:03:08.556 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:08.562 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:08.563 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:08.569 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:11.452 info: scanner:COM8: Port Opened
+2025-12-06 17:03:11.457 info: UI Notified: COM8 connected
+2025-12-06 17:03:11.536 info: New Client Connected : PPidx1IwOUvCYhvfAAAB
+2025-12-06 17:03:11.556 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:11.560 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:12.495 info: New Client Connected : 55m5vXM-OLLYHorAAAAD
+2025-12-06 17:03:12.508 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:12.516 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:18.871 info: scanner:COM8: Port Opened
+2025-12-06 17:03:18.876 info: UI Notified: COM8 connected
+2025-12-06 17:03:19.043 info: New Client Connected : mDKK4JtnI0z0a-KVAAAB
+2025-12-06 17:03:19.063 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:19.067 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:19.521 info: New Client Connected : zfPwvw7arJH6xNGMAAAD
+2025-12-06 17:03:19.531 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:19.537 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:36.658 info: New Client Connected : bjnsBKE29kM6YuBHAAAF
+2025-12-06 17:03:36.673 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:03:36.675 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:03:38.587 info: scanner:COM8: Port Closed
+2025-12-06 17:03:38.592 info: UI Notified: COM8 disconnected
+2025-12-06 17:03:40.630 info: scanner:COM8: Port Opened
+2025-12-06 17:03:40.636 info: UI Notified: COM8 connected
+2025-12-06 17:03:42.405 info: Event : command , Message : {"button":"rgb"}
+2025-12-06 17:03:42.409 info: scanner Port Write Success: $,RGB,1,#
+2025-12-06 17:03:44.015 info: scanner Port Data: $,RGB,1,PASS,
+2025-12-06 17:03:44.016 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 17:03:46.490 info: Event : command , Message : {"button":"pcf3"}
+2025-12-06 17:03:46.493 info: scanner Port Write Success: $,pcf3,1,#
+2025-12-06 17:03:46.499 info: scanner Port Data: 
+$,PCF3,1,INVALID COMMAND,
+2025-12-06 17:03:46.500 info: Serial Data Received: $,PCF3,1,INVALID COMMAND,
+2025-12-06 17:04:00.810 info: scanner:COM8: Port Opened
+2025-12-06 17:04:00.815 info: UI Notified: COM8 connected
+2025-12-06 17:04:01.552 info: New Client Connected : 9NJtUk_wXqILyVp2AAAC
+2025-12-06 17:04:01.571 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:01.596 info: New Client Connected : FjiSvfqKhCJBB_MaAAAD
+2025-12-06 17:04:01.611 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:01.620 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:01.629 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:04.772 info: scanner:COM8: Port Opened
+2025-12-06 17:04:04.777 info: UI Notified: COM8 connected
+2025-12-06 17:04:04.829 info: New Client Connected : j22_mufvKaRJgEv0AAAB
+2025-12-06 17:04:04.849 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:04.852 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:05.500 info: New Client Connected : LrxVLZlJ04LtWKLLAAAD
+2025-12-06 17:04:05.510 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:05.514 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:08.456 info: scanner:COM8: Port Opened
+2025-12-06 17:04:08.460 info: UI Notified: COM8 connected
+2025-12-06 17:04:08.538 info: New Client Connected : jYgFi2GKRVGQQsltAAAC
+2025-12-06 17:04:08.555 info: New Client Connected : KcTt470W-1HrvpQCAAAD
+2025-12-06 17:04:08.567 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:08.570 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:08.575 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:08.578 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:11.374 info: scanner:COM8: Port Opened
+2025-12-06 17:04:11.379 info: UI Notified: COM8 connected
+2025-12-06 17:04:11.533 info: New Client Connected : JAt2qgA1gZKrgJdDAAAC
+2025-12-06 17:04:11.547 info: New Client Connected : Qdj4jRw4XG-wA7U7AAAD
+2025-12-06 17:04:11.557 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:11.561 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:11.563 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:11.568 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:14.468 info: scanner:COM8: Port Opened
+2025-12-06 17:04:14.472 info: UI Notified: COM8 connected
+2025-12-06 17:04:14.524 info: New Client Connected : lpFyd45872_iiSW1AAAC
+2025-12-06 17:04:14.542 info: New Client Connected : 1VZjWw3PzjO6mqZPAAAD
+2025-12-06 17:04:14.552 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:14.556 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:14.558 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:14.564 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:17.627 info: scanner:COM8: Port Opened
+2025-12-06 17:04:17.632 info: UI Notified: COM8 connected
+2025-12-06 17:04:17.794 info: New Client Connected : fmes05Ey7eUfkdjtAAAB
+2025-12-06 17:04:17.813 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:17.817 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:18.524 info: New Client Connected : TV1l55fO14cFk2TRAAAD
+2025-12-06 17:04:18.540 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:18.546 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:23.512 info: New Client Connected : VAQfFIbY0EGU29j9AAAF
+2025-12-06 17:04:23.523 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:04:23.528 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:04:25.216 info: scanner:COM8: Port Closed
+2025-12-06 17:04:25.220 info: UI Notified: COM8 disconnected
+2025-12-06 17:04:27.251 info: scanner:COM8: Port Opened
+2025-12-06 17:04:27.254 info: UI Notified: COM8 connected
+2025-12-06 17:04:29.070 info: Event : command , Message : {"button":"output"}
+2025-12-06 17:04:29.074 info: scanner Port Write Success: $,OUTPUT,1,#
+2025-12-06 17:04:29.280 info: scanner Port Data: $,OUT,0,1,PASS,
+2025-12-06 17:04:29.282 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 17:04:29.681 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 17:04:29.682 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 17:04:30.081 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 17:04:30.083 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 17:04:30.482 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 17:04:30.483 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 17:04:30.883 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 17:04:30.885 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 17:04:31.284 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 17:04:31.285 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 17:04:31.685 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 17:04:31.688 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 17:04:32.086 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 17:04:32.087 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 17:04:38.435 info: Event : command , Message : {"button":"pcf3"}
+2025-12-06 17:04:38.439 info: scanner Port Write Success: $,PCF3,1,#
+2025-12-06 17:04:38.445 info: scanner Port Data: 
+$,PCF3,1,INVALID COMMAND,
+2025-12-06 17:04:38.446 info: Serial Data Received: $,PCF3,1,INVALID COMMAND,
+2025-12-06 17:04:51.436 info: Event : command , Message : {"button":"mac"}
+2025-12-06 17:04:51.440 info: scanner Port Write Success: $,MAC,1,#
+2025-12-06 17:04:53.906 info: Event : command , Message : {"button":"rgb"}
+2025-12-06 17:04:53.908 info: scanner Port Write Success: $,RGB,1,#
+2025-12-06 17:04:55.957 info: Event : command , Message : {"button":"all"}
+2025-12-06 17:04:55.960 info: scanner Port Write Success: $,ALL,1,#
+2025-12-06 17:05:03.009 info: scanner Port Data: 
+.....................
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:05:03.010 info: Serial Data Received: .....................
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:05:03.511 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:05:03.513 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:05:05.110 info: scanner Port Data: 
+$,RGB,1,PASS,
+2025-12-06 17:05:05.112 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 17:05:06.711 info: scanner Port Data: 
+$,RGB,1,PASS,
+2025-12-06 17:05:06.712 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 17:05:06.716 info: scanner Port Data: 
+$,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 17:05:06.716 info: Serial Data Received: $,WIFI,1,PASS,ALREADY CONNECTED TO 192.168.1.12,
+2025-12-06 17:05:09.715 info: scanner Port Data: $,MQTT,2,FAIL,-2,
+2025-12-06 17:05:09.716 info: Serial Data Received: $,MQTT,2,FAIL,-2,
+2025-12-06 17:05:17.952 info: scanner Port Data: 
+$,RTC,1,PASS,
+2025-12-06 17:05:17.953 info: Serial Data Received: $,RTC,1,PASS,
+2025-12-06 17:05:19.012 info: scanner Port Data: 
+$,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:05:19.013 info: Serial Data Received: $,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:05:19.020 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:05:19.023 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:05:19.027 info: scanner Port Data: 
+$,PCF1,1,PASS,
+2025-12-06 17:05:19.028 info: Serial Data Received: $,PCF1,1,PASS,
+2025-12-06 17:05:19.123 info: scanner Port Data: 
+$,PCF2,1,PASS,
+2025-12-06 17:05:19.124 info: Serial Data Received: $,PCF2,1,PASS,
+2025-12-06 17:05:49.226 info: scanner Port Data: 
+$,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.227 info: Serial Data Received: $,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.232 info: scanner Port Data: 
+$,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.234 info: Serial Data Received: $,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.239 info: scanner Port Data: 
+$,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.243 info: Serial Data Received: $,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.246 info: scanner Port Data: 
+$,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.247 info: Serial Data Received: $,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.262 info: scanner Port Data: 
+$,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.263 info: Serial Data Received: $,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.272 info: scanner Port Data: 
+$,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.274 info: Serial Data Received: $,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.275 info: scanner Port Data: 
+$,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.276 info: Serial Data Received: $,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.276 info: scanner Port Data: 
+$,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.277 info: Serial Data Received: $,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:05:49.456 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 17:05:49.458 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 17:05:49.857 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 17:05:49.858 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 17:05:50.258 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 17:05:50.259 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 17:05:50.659 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 17:05:50.660 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 17:05:51.060 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 17:05:51.061 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 17:05:51.461 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 17:05:51.461 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 17:05:51.862 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 17:05:51.863 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 17:05:52.263 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 17:05:52.264 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 17:06:57.875 info: Event : command , Message : {"button":"rs232"}
+2025-12-06 17:06:57.877 info: scanner Port Write Success: $,RS232,1,#
+2025-12-06 17:06:57.883 info: scanner Port Data: 
+$,RS232,1,INVALID COMMAND,
+2025-12-06 17:06:57.884 info: Serial Data Received: $,RS232,1,INVALID COMMAND,
+2025-12-06 17:26:12.080 info: Event : command , Message : {"button":"rs485"}
+2025-12-06 17:26:12.082 info: scanner Port Write Success: $,RS485,1,#
+2025-12-06 17:26:12.088 info: scanner Port Data: 
+$,RS485,1,INVALID COMMAND,
+2025-12-06 17:26:12.088 info: Serial Data Received: $,RS485,1,INVALID COMMAND,
+2025-12-06 17:26:14.956 info: Event : command , Message : {"button":"output"}
+2025-12-06 17:26:14.958 info: scanner Port Write Success: $,OUTPUT,1,#
+2025-12-06 17:26:15.165 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 17:26:15.165 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 17:26:15.565 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 17:26:15.565 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 17:26:15.966 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 17:26:15.967 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 17:26:16.368 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 17:26:16.369 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 17:26:16.768 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 17:26:16.769 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 17:26:17.169 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 17:26:17.170 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 17:26:17.570 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 17:26:17.571 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 17:26:17.972 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 17:26:17.972 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 17:26:19.148 info: Event : command , Message : {"button":"ws"}
+2025-12-06 17:26:19.150 info: scanner Port Write Success: $,WS,1,#
+2025-12-06 17:26:19.154 info: scanner Port Data: 
+$,WS,1,INVALID COMMAND,
+2025-12-06 17:26:19.155 info: Serial Data Received: $,WS,1,INVALID COMMAND,
+2025-12-06 17:26:58.370 info: scanner:COM8: Port Opened
+2025-12-06 17:26:58.374 info: UI Notified: COM8 connected
+2025-12-06 17:26:58.534 info: New Client Connected : g2qn3uTLfy6ikkaGAAAC
+2025-12-06 17:26:58.540 info: New Client Connected : ri6Cgr3M35u-mPnqAAAD
+2025-12-06 17:26:58.557 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:26:58.561 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:26:58.562 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:26:58.568 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:27:00.557 info: scanner:COM8: Port Opened
+2025-12-06 17:27:00.561 info: UI Notified: COM8 connected
+2025-12-06 17:27:01.524 info: New Client Connected : EqClxBfuyYthuUiHAAAC
+2025-12-06 17:27:01.527 info: New Client Connected : BRWMyhi1KmzPLDSiAAAD
+2025-12-06 17:27:01.544 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:27:01.546 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:27:01.551 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:27:01.563 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:27:05.951 info: scanner:COM8: Port Opened
+2025-12-06 17:27:05.955 info: UI Notified: COM8 connected
+2025-12-06 17:27:06.023 info: New Client Connected : LLMI1U5wWm5HGyjOAAAB
+2025-12-06 17:27:06.038 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:27:06.040 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:27:06.521 info: New Client Connected : dbmdjbdKmIKcO8jFAAAD
+2025-12-06 17:27:06.528 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:27:06.532 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:27:10.996 info: scanner:COM8: Port Closed
+2025-12-06 17:27:10.999 info: UI Notified: COM8 disconnected
+2025-12-06 17:27:13.004 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:27:13.005 error: scanner Port Error: Port is not open
+2025-12-06 17:27:15.010 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:27:15.011 error: scanner Port Error: Port is not open
+2025-12-06 17:27:16.018 info: New Client Connected : Z4J-M5kbpN9VVfzmAAAF
+2025-12-06 17:27:16.024 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 17:27:16.036 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:27:17.016 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:27:17.017 error: scanner Port Error: Port is not open
+2025-12-06 17:27:19.040 info: scanner:COM8: Port Opened
+2025-12-06 17:27:19.042 info: UI Notified: COM8 connected
+2025-12-06 17:27:22.065 info: Event : command , Message : {"button":"all"}
+2025-12-06 17:27:22.068 info: scanner Port Write Success: $,ALL,1,#
+2025-12-06 17:27:23.674 info: scanner Port Data: $,RGB,1,PASS,
+2025-12-06 17:27:23.675 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 17:27:28.792 info: scanner Port Data: 
+........
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:27:28.793 info: Serial Data Received: ........
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:27:29.351 info: scanner Port Data: 
+$,MQTT,1,PASS,
+2025-12-06 17:27:29.352 info: Serial Data Received: $,MQTT,1,PASS,
+2025-12-06 17:27:38.189 info: scanner Port Data: 
+$,RTC,1,PASS,
+2025-12-06 17:27:38.189 info: Serial Data Received: $,RTC,1,PASS,
+2025-12-06 17:27:39.249 info: scanner Port Data: 
+$,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:27:39.250 info: Serial Data Received: $,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:27:39.252 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:27:39.252 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:27:39.255 info: scanner Port Data: 
+$,PCF1,1,PASS,
+2025-12-06 17:27:39.255 info: Serial Data Received: $,PCF1,1,PASS,
+2025-12-06 17:27:39.361 info: scanner Port Data: 
+$,PCF2,1,PASS,
+2025-12-06 17:27:39.361 info: Serial Data Received: $,PCF2,1,PASS,
+2025-12-06 17:28:09.466 info: scanner Port Data: 
+$,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.467 info: Serial Data Received: $,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.469 info: scanner Port Data: 
+$,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.470 info: Serial Data Received: $,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.472 info: scanner Port Data: 
+$,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.473 info: Serial Data Received: $,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.477 info: scanner Port Data: 
+$,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.478 info: Serial Data Received: $,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.483 info: scanner Port Data: 
+$,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.483 info: Serial Data Received: $,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.488 info: scanner Port Data: 
+$,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.489 info: Serial Data Received: $,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.491 info: scanner Port Data: 
+$,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.492 info: Serial Data Received: $,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.497 info: scanner Port Data: 
+$,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.497 info: Serial Data Received: $,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:28:09.693 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 17:28:09.693 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 17:28:10.094 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 17:28:10.095 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 17:28:10.495 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 17:28:10.495 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 17:28:10.896 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 17:28:10.897 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 17:28:11.297 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 17:28:11.298 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 17:28:11.698 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 17:28:11.699 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 17:28:12.099 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 17:28:12.099 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 17:28:12.500 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 17:28:12.501 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 17:28:26.866 info: scanner:COM8: Port Opened
+2025-12-06 17:28:26.870 info: UI Notified: COM8 connected
+2025-12-06 17:28:28.600 info: scanner:COM8: Port Opened
+2025-12-06 17:28:28.604 info: UI Notified: COM8 connected
+2025-12-06 17:28:29.722 info: scanner:COM8: Port Opened
+2025-12-06 17:28:29.726 info: UI Notified: COM8 connected
+2025-12-06 17:28:29.826 info: New Client Connected : sjEqBoCzYprnrVdXAAAC
+2025-12-06 17:28:29.835 info: New Client Connected : tkNHBbUxLGeVoc_5AAAD
+2025-12-06 17:28:29.850 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:28:29.851 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:28:29.857 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:28:29.870 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:28:42.749 info: scanner:COM8: Port Opened
+2025-12-06 17:28:42.755 info: UI Notified: COM8 connected
+2025-12-06 17:28:43.534 info: New Client Connected : LVtJfPQiBAqQvMb0AAAB
+2025-12-06 17:28:43.549 info: New Client Connected : ookQ0J3Xdczm2rR2AAAD
+2025-12-06 17:28:43.558 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:28:43.559 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:28:43.562 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:28:43.566 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:28:57.776 info: scanner:COM8: Port Opened
+2025-12-06 17:28:57.780 info: UI Notified: COM8 connected
+2025-12-06 17:28:58.518 info: New Client Connected : G8tCUJGAvar3CGrBAAAC
+2025-12-06 17:28:58.521 info: New Client Connected : BF40bBQrk_rkFyryAAAD
+2025-12-06 17:28:58.538 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:28:58.539 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:28:58.542 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:28:58.551 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:29:02.000 info: New Client Connected : 9nrqvCqE966vPwYFAAAF
+2025-12-06 17:29:02.010 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:29:02.013 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:29:03.995 info: scanner:COM8: Port Closed
+2025-12-06 17:29:03.997 info: UI Notified: COM8 disconnected
+2025-12-06 17:29:06.027 info: scanner:COM8: Port Opened
+2025-12-06 17:29:06.030 info: UI Notified: COM8 connected
+2025-12-06 17:29:07.611 info: Event : command , Message : {"button":"all"}
+2025-12-06 17:29:07.614 info: scanner Port Write Success: $,ALL,1,#
+2025-12-06 17:29:09.220 info: scanner Port Data: $,RGB,1,PASS,
+2025-12-06 17:29:09.221 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 17:29:11.836 info: scanner Port Data: 
+...
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:29:11.837 info: Serial Data Received: ...
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:29:12.364 info: scanner Port Data: 
+$,MQTT,1,PASS,
+2025-12-06 17:29:12.365 info: Serial Data Received: $,MQTT,1,PASS,
+2025-12-06 17:29:21.763 info: scanner Port Data: 
+$,RTC,1,PASS,
+2025-12-06 17:29:21.764 info: Serial Data Received: $,RTC,1,PASS,
+2025-12-06 17:29:22.824 info: scanner Port Data: 
+$,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:29:22.824 info: Serial Data Received: $,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:29:22.827 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:29:22.827 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:29:22.830 info: scanner Port Data: 
+$,PCF1,1,PASS,
+2025-12-06 17:29:22.830 info: Serial Data Received: $,PCF1,1,PASS,
+2025-12-06 17:29:22.935 info: scanner Port Data: 
+$,PCF2,1,PASS,
+2025-12-06 17:29:22.936 info: Serial Data Received: $,PCF2,1,PASS,
+2025-12-06 17:29:53.039 info: scanner Port Data: 
+$,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.039 info: Serial Data Received: $,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.044 info: scanner Port Data: 
+$,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.045 info: Serial Data Received: $,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.047 info: scanner Port Data: 
+$,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.047 info: Serial Data Received: $,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.053 info: scanner Port Data: 
+$,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.054 info: Serial Data Received: $,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.058 info: scanner Port Data: 
+$,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.059 info: Serial Data Received: $,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.064 info: scanner Port Data: 
+$,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.064 info: Serial Data Received: $,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.066 info: scanner Port Data: 
+$,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.067 info: Serial Data Received: $,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.072 info: scanner Port Data: 
+$,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.072 info: Serial Data Received: $,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:29:53.268 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 17:29:53.269 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 17:29:53.669 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 17:29:53.670 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 17:29:54.070 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 17:29:54.071 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 17:29:54.471 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 17:29:54.472 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 17:29:54.872 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 17:29:54.873 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 17:29:55.274 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 17:29:55.275 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 17:29:55.674 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 17:29:55.675 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 17:29:56.075 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 17:29:56.076 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 17:35:36.750 info: New Client Connected : R5khqXM-Edh_XnCwAAAH
+2025-12-06 17:35:36.762 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:35:36.764 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:35:40.686 info: scanner:COM8: Port Closed
+2025-12-06 17:35:40.688 info: UI Notified: COM8 disconnected
+2025-12-06 17:35:42.719 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:35:42.720 error: scanner Port Error: Port is not open
+2025-12-06 17:35:44.745 info: scanner:COM8: Port Opened
+2025-12-06 17:35:44.747 info: UI Notified: COM8 connected
+2025-12-06 17:35:49.210 info: Event : command , Message : {"button":"all"}
+2025-12-06 17:35:49.213 info: scanner Port Write Success: $,ALL,1,#
+2025-12-06 17:35:50.818 info: scanner Port Data: 
+ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x23 (DOWNLOAD(USB/UART0))
+waiting for download
+$,RGB,1,PASS,
+2025-12-06 17:35:50.819 info: Serial Data Received: ESP-ROM:esp32s3-20210327
+Build:Mar 27 2021
+rst:0x1 (POWERON),boot:0x23 (DOWNLOAD(USB/UART0))
+waiting for download
+$,RGB,1,PASS,
+2025-12-06 17:35:53.885 info: scanner Port Data: 
+....
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:35:53.885 info: Serial Data Received: ....
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:35:54.441 info: scanner Port Data: 
+$,MQTT,1,PASS,
+2025-12-06 17:35:54.442 info: Serial Data Received: $,MQTT,1,PASS,
+2025-12-06 17:35:59.856 info: scanner Port Data: 
+$,RTC,2,FAIL,NTP SERVER,
+2025-12-06 17:35:59.857 info: Serial Data Received: $,RTC,2,FAIL,NTP SERVER,
+2025-12-06 17:36:00.416 info: scanner Port Data: 
+$,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:36:00.417 info: Serial Data Received: $,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:36:00.420 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:36:00.420 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:36:00.426 info: scanner Port Data: 
+$,PCF1,1,PASS,
+2025-12-06 17:36:00.427 info: Serial Data Received: $,PCF1,1,PASS,
+2025-12-06 17:36:00.527 info: scanner Port Data: 
+$,PCF2,1,PASS,
+2025-12-06 17:36:00.528 info: Serial Data Received: $,PCF2,1,PASS,
+2025-12-06 17:36:30.631 info: scanner Port Data: 
+$,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.632 info: Serial Data Received: $,INPUT,0,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.637 info: scanner Port Data: 
+$,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.637 info: Serial Data Received: $,INPUT,1,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.640 info: scanner Port Data: 
+$,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.641 info: Serial Data Received: $,INPUT,2,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.645 info: scanner Port Data: 
+$,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.646 info: Serial Data Received: $,INPUT,3,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.651 info: scanner Port Data: 
+$,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.651 info: Serial Data Received: $,INPUT,4,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.741 info: scanner Port Data: 
+$,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.742 info: Serial Data Received: $,INPUT,5,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.745 info: scanner Port Data: 
+$,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.746 info: Serial Data Received: $,INPUT,6,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.748 info: scanner Port Data: 
+$,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.749 info: Serial Data Received: $,INPUT,7,2,FAIL,BUTTON NOT PRESSED OR INPUT FAULT,
+2025-12-06 17:36:30.861 info: scanner Port Data: 
+$,OUT,0,1,PASS,
+2025-12-06 17:36:30.862 info: Serial Data Received: $,OUT,0,1,PASS,
+2025-12-06 17:36:31.262 info: scanner Port Data: 
+$,OUT,1,1,PASS,
+2025-12-06 17:36:31.263 info: Serial Data Received: $,OUT,1,1,PASS,
+2025-12-06 17:36:31.663 info: scanner Port Data: 
+$,OUT,2,1,PASS,
+2025-12-06 17:36:31.664 info: Serial Data Received: $,OUT,2,1,PASS,
+2025-12-06 17:36:32.064 info: scanner Port Data: 
+$,OUT,3,1,PASS,
+2025-12-06 17:36:32.065 info: Serial Data Received: $,OUT,3,1,PASS,
+2025-12-06 17:36:32.465 info: scanner Port Data: 
+$,OUT,4,1,PASS,
+2025-12-06 17:36:32.467 info: Serial Data Received: $,OUT,4,1,PASS,
+2025-12-06 17:36:32.866 info: scanner Port Data: 
+$,OUT,5,1,PASS,
+2025-12-06 17:36:32.867 info: Serial Data Received: $,OUT,5,1,PASS,
+2025-12-06 17:36:33.267 info: scanner Port Data: 
+$,OUT,6,1,PASS,
+2025-12-06 17:36:33.268 info: Serial Data Received: $,OUT,6,1,PASS,
+2025-12-06 17:36:33.668 info: scanner Port Data: 
+$,OUT,7,1,PASS,
+2025-12-06 17:36:33.669 info: Serial Data Received: $,OUT,7,1,PASS,
+2025-12-06 17:38:36.321 info: New Client Connected : 8CtY4elATX4v2dFHAAAJ
+2025-12-06 17:38:36.341 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:38:36.343 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:38:53.864 info: scanner:COM8: Port Closed
+2025-12-06 17:38:53.867 info: UI Notified: COM8 disconnected
+2025-12-06 17:38:55.879 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:38:55.880 error: scanner Port Error: Port is not open
+2025-12-06 17:38:57.905 info: scanner:COM8: Port Opened
+2025-12-06 17:38:57.907 info: UI Notified: COM8 connected
+2025-12-06 17:39:01.247 info: New Client Connected : CWjHUQXsWDXyAeUWAAAL
+2025-12-06 17:39:01.257 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:39:01.259 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:40:30.263 info: New Client Connected : ZV1PsYRqden1TXLCAAAN
+2025-12-06 17:40:30.272 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:40:30.274 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:42:54.829 info: Event : command , Message : {"button":"PCF3"}
+2025-12-06 17:42:54.829 warn: Unknown Button Pressed: PCF3
+2025-12-06 17:43:47.364 info: scanner:COM8: Port Closed
+2025-12-06 17:43:47.366 info: UI Notified: COM8 disconnected
+2025-12-06 17:43:49.383 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:43:49.384 error: scanner Port Error: Port is not open
+2025-12-06 17:43:51.417 info: scanner:COM8: Port Opened
+2025-12-06 17:43:51.419 info: UI Notified: COM8 connected
+2025-12-06 17:43:54.878 info: Event : command , Message : {"button":"all"}
+2025-12-06 17:43:54.880 info: scanner Port Write Success: $,ALL,1,#
+2025-12-06 17:43:56.486 info: scanner Port Data: 
+$,RGB,1,PASS,
+2025-12-06 17:43:56.486 info: Serial Data Received: $,RGB,1,PASS,
+2025-12-06 17:43:59.562 info: scanner Port Data: 
+....
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:43:59.563 info: Serial Data Received: ....
+$,WIFI,1,PASS  192.168.1.12,
+2025-12-06 17:44:00.093 info: scanner Port Data: 
+$,MQTT,1,PASS,
+2025-12-06 17:44:00.094 info: Serial Data Received: $,MQTT,1,PASS,
+2025-12-06 17:44:05.509 info: New Client Connected : qPoQ_YuJBishLuy7AAAP
+2025-12-06 17:44:05.520 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:44:05.523 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:44:07.411 info: scanner Port Data: 
+$,RTC,1,PASS,
+2025-12-06 17:44:07.411 info: Serial Data Received: $,RTC,1,PASS,
+2025-12-06 17:44:08.471 info: scanner Port Data: 
+$,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:44:08.472 info: Serial Data Received: $,ETHERNET,2,FAIL,DHCP FAIL,
+2025-12-06 17:44:08.474 info: scanner Port Data: 
+$,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:44:08.474 info: Serial Data Received: $,MAC,1,PASS,94:A9:90:04:42:CC,
+2025-12-06 17:44:08.476 info: scanner Port Data: 
+$,PCF1,1,PASS,
+2025-12-06 17:44:08.477 info: Serial Data Received: $,PCF1,1,PASS,
+2025-12-06 17:44:08.582 info: scanner Port Data: 
+$,PCF2,1,PASS,
+2025-12-06 17:44:08.583 info: Serial Data Received: $,PCF2,1,PASS,
+2025-12-06 17:44:33.365 info: scanner:COM8: Port Closed
+2025-12-06 17:44:33.367 info: UI Notified: COM8 disconnected
+2025-12-06 17:44:35.374 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:44:35.375 error: scanner Port Error: Port is not open
+2025-12-06 17:44:37.404 info: scanner:COM8: Port Opened
+2025-12-06 17:44:37.406 info: UI Notified: COM8 connected
+2025-12-06 17:48:35.258 info: New Client Connected : Q9gf1ToCfEfv52piAAAR
+2025-12-06 17:48:35.266 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:48:35.268 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:51:05.219 info: scanner:COM8: Port Opened
+2025-12-06 17:51:05.223 info: UI Notified: COM8 connected
+2025-12-06 17:51:05.549 info: New Client Connected : IsNFY36flLt2lDLyAAAD
+2025-12-06 17:51:05.557 info: New Client Connected : iva3UwXsYCkcoBaDAAAE
+2025-12-06 17:51:05.576 info: New Client Connected : NfXk8WbLe6QCd93LAAAF
+2025-12-06 17:51:05.586 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:51:05.587 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:51:05.594 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:51:05.599 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:51:05.603 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:51:05.612 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:51:24.371 info: New Client Connected : TE219Ka7uuJ060iJAAAH
+2025-12-06 17:51:24.386 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:51:24.391 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:52:14.380 info: New Client Connected : p1E2piNq6PfF_oD7AAAJ
+2025-12-06 17:52:14.389 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:52:14.394 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:43.357 info: scanner:COM8: Port Opened
+2025-12-06 17:53:43.363 info: UI Notified: COM8 connected
+2025-12-06 17:53:43.376 info: New Client Connected : ZsI-kGhUWEEka-kaAAAB
+2025-12-06 17:53:43.391 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:43.396 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:45.613 info: scanner:COM8: Port Opened
+2025-12-06 17:53:45.617 info: UI Notified: COM8 connected
+2025-12-06 17:53:45.801 info: New Client Connected : 6G_zyQ1kky_z7QG-AAAB
+2025-12-06 17:53:45.818 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:45.826 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:48.181 info: scanner:COM8: Port Opened
+2025-12-06 17:53:48.186 info: UI Notified: COM8 connected
+2025-12-06 17:53:48.519 info: New Client Connected : 41IFo9qGL4EkVYVpAAAC
+2025-12-06 17:53:48.524 info: New Client Connected : IeLHeDzf-qqRiTBlAAAD
+2025-12-06 17:53:48.544 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:48.546 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:48.551 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:48.554 info: New Client Connected : K2VJmAzt32EPHqLjAAAF
+2025-12-06 17:53:48.563 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:48.565 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:48.568 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:50.402 info: scanner:COM8: Port Opened
+2025-12-06 17:53:50.406 info: UI Notified: COM8 connected
+2025-12-06 17:53:50.521 info: New Client Connected : Q3KuXILCiN0rRvH6AAAC
+2025-12-06 17:53:50.534 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:50.539 info: New Client Connected : ve3Hsbu0BHNTuc0uAAAD
+2025-12-06 17:53:50.546 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:50.551 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:50.554 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:51.502 info: New Client Connected : KSRYCL4H2IUXtS2QAAAF
+2025-12-06 17:53:51.510 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:52.751 info: scanner:COM8: Port Opened
+2025-12-06 17:53:52.755 info: UI Notified: COM8 connected
+2025-12-06 17:53:52.826 info: New Client Connected : zT4QMOyFOAXVAhpzAAAB
+2025-12-06 17:53:52.842 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:52.846 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:53.499 info: New Client Connected : WPq-gCK2VWQa65p4AAAD
+2025-12-06 17:53:53.511 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:53.516 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:53:54.500 info: New Client Connected : _pJArdVEBcm-xqDgAAAF
+2025-12-06 17:53:54.510 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:53:54.516 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:08.314 info: scanner:COM8: Port Opened
+2025-12-06 17:54:08.319 info: UI Notified: COM8 connected
+2025-12-06 17:54:08.358 info: New Client Connected : CvukwzaStL9WiJ6UAAAD
+2025-12-06 17:54:08.376 info: New Client Connected : hdYyLKt2rPwaJavkAAAE
+2025-12-06 17:54:08.380 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:08.387 info: New Client Connected : 5JbwtAmigrGVhsEoAAAF
+2025-12-06 17:54:08.394 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:08.397 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:08.399 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:08.403 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:08.409 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:33.617 info: scanner:COM8: Port Opened
+2025-12-06 17:54:33.622 info: UI Notified: COM8 connected
+2025-12-06 17:54:33.885 info: New Client Connected : sPSZ0i0KjQ_ZxsMgAAAB
+2025-12-06 17:54:33.902 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:33.906 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:37.499 info: New Client Connected : GEZIlT4XZCDyVR8CAAAE
+2025-12-06 17:54:37.507 info: New Client Connected : pvc_3O1xHZg9zOZNAAAF
+2025-12-06 17:54:37.514 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:37.517 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:37.520 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:37.524 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:42.670 info: scanner:COM8: Port Opened
+2025-12-06 17:54:42.676 info: UI Notified: COM8 connected
+2025-12-06 17:54:42.777 info: New Client Connected : 2lv7aByM6Hh4Ok9dAAAC
+2025-12-06 17:54:42.790 info: New Client Connected : T0wQDBWRbOqkpNPYAAAD
+2025-12-06 17:54:42.798 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:42.802 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:42.804 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:42.809 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:43.499 info: New Client Connected : arkQHOp6oN2oygaxAAAF
+2025-12-06 17:54:43.509 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:43.511 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:48.307 info: scanner:COM8: Port Opened
+2025-12-06 17:54:48.312 info: UI Notified: COM8 connected
+2025-12-06 17:54:48.524 info: New Client Connected : QzHWy6GlikvYBi1YAAAB
+2025-12-06 17:54:48.537 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:48.542 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:49.507 info: New Client Connected : -L2lr7imv6dFR_zmAAAE
+2025-12-06 17:54:49.520 info: New Client Connected : WWdH8H7iZsIQbLEnAAAF
+2025-12-06 17:54:49.524 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:49.529 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:54:49.532 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:54:49.546 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:55:26.163 info: scanner:COM8: Port Opened
+2025-12-06 17:55:26.169 info: UI Notified: COM8 connected
+2025-12-06 17:55:26.544 info: New Client Connected : ZvwLGL64Soen7T6XAAAB
+2025-12-06 17:55:26.567 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:55:26.580 info: New Client Connected : uxjZ3GtQEcp7gBCZAAAE
+2025-12-06 17:55:26.585 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:55:26.599 info: New Client Connected : uzoaeI4AGaylsAQ7AAAF
+2025-12-06 17:55:26.603 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:55:26.611 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:55:26.615 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:55:26.633 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:18.652 info: scanner:COM8: Port Opened
+2025-12-06 17:56:18.658 info: UI Notified: COM8 connected
+2025-12-06 17:56:19.528 info: New Client Connected : x7MbrnmWqo6Ug1z2AAAD
+2025-12-06 17:56:22.718 info: scanner:COM8: Port Opened
+2025-12-06 17:56:22.723 info: UI Notified: COM8 connected
+2025-12-06 17:56:22.773 info: New Client Connected : 7O97loTBlMckhgvcAAAB
+2025-12-06 17:56:22.783 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:22.789 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:23.507 info: New Client Connected : TBMk-p6-oWWIhQ9wAAAE
+2025-12-06 17:56:23.518 info: New Client Connected : 6sQ-zChG4Wtb1bMBAAAF
+2025-12-06 17:56:23.523 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:23.527 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:23.531 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:23.563 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:25.064 info: scanner:COM8: Port Opened
+2025-12-06 17:56:25.069 info: UI Notified: COM8 connected
+2025-12-06 17:56:25.531 info: New Client Connected : lnn57lKPW7y-bVxcAAAB
+2025-12-06 17:56:25.554 info: New Client Connected : 0W0QlgOPFjIjFYSkAAAE
+2025-12-06 17:56:25.564 info: New Client Connected : SRl4dVMNemPWmSKMAAAF
+2025-12-06 17:56:25.567 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:25.582 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:25.585 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:25.587 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:25.591 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:25.598 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:28.569 info: New Client Connected : dW-B5btpE6QNaaW9AAAH
+2025-12-06 17:56:28.580 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:28.605 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:31.622 info: New Client Connected : y5QaMmGn6_bRZn2tAAAJ
+2025-12-06 17:56:31.635 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:31.637 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 17:56:34.796 info: scanner:COM8: Port Closed
+2025-12-06 17:56:34.836 info: UI Notified: COM8 disconnected
+2025-12-06 17:56:36.873 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:56:36.874 error: scanner Port Error: Port is not open
+2025-12-06 17:56:37.403 info: New Client Connected : PA6Gz885kwiksyZTAAAL
+2025-12-06 17:56:37.420 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:37.426 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 17:56:38.875 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:56:38.876 error: scanner Port Error: Port is not open
+2025-12-06 17:56:39.114 info: New Client Connected : pKv3_fvnQH7w2xEIAAAN
+2025-12-06 17:56:39.120 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 17:56:39.122 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:40.889 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 17:56:40.891 error: scanner Port Error: Port is not open
+2025-12-06 17:56:42.917 info: scanner:COM8: Port Opened
+2025-12-06 17:56:42.919 info: UI Notified: COM8 connected
+2025-12-06 17:56:46.059 info: New Client Connected : 2o1t_pU4hYtA1dBtAAAP
+2025-12-06 17:56:46.074 info: Event : test , Message : {"test":"ok"}
+2025-12-06 17:56:46.086 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:01:27.578 info: scanner:COM8: Port Opened
+2025-12-06 18:01:27.583 info: UI Notified: COM8 connected
+2025-12-06 18:01:27.791 info: New Client Connected : Un4wxV4-B3y_ioRTAAAC
+2025-12-06 18:01:27.801 info: New Client Connected : 8SfyLFdI_GQOry1aAAAD
+2025-12-06 18:01:27.817 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:01:27.822 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:01:27.841 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:01:27.854 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:01:28.514 info: New Client Connected : AtF4PuGxeBgtWF2uAAAF
+2025-12-06 18:01:28.524 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:01:28.527 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:28.516 info: New Client Connected : qzTyF5msfZT6lxyDAAAH
+2025-12-06 18:02:28.529 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:28.536 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:30.304 info: New Client Connected : LE_o-XG8MBC_LgCTAAAJ
+2025-12-06 18:02:30.315 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:30.319 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:31.008 info: New Client Connected : c8A1uiOVxkZY05_qAAAL
+2025-12-06 18:02:31.021 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:31.023 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:31.169 info: New Client Connected : eHs8EBb7yS0ceZEvAAAN
+2025-12-06 18:02:31.184 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:31.186 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:31.359 info: New Client Connected : 1JxSh-WM5nIXpKbSAAAP
+2025-12-06 18:02:31.368 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:31.371 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:32.324 info: New Client Connected : dpHmazsfdhm5byIzAAAR
+2025-12-06 18:02:32.335 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:32.337 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:33.261 info: New Client Connected : m6u87CMTNZyQpY_0AAAT
+2025-12-06 18:02:33.277 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:33.281 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:33.454 info: New Client Connected : 7vDFOPRsSWh_6BJSAAAV
+2025-12-06 18:02:33.465 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:33.467 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:36.056 info: New Client Connected : 9D90ysR1vRU1R6waAAAX
+2025-12-06 18:02:36.073 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:02:36.079 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:43.125 info: scanner:COM8: Port Closed
+2025-12-06 18:02:43.127 info: UI Notified: COM8 disconnected
+2025-12-06 18:02:45.172 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:45.173 error: scanner Port Error: Port is not open
+2025-12-06 18:02:47.186 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:47.187 error: scanner Port Error: Port is not open
+2025-12-06 18:02:48.643 info: New Client Connected : EBasbTW67ZfmIPJqAAAZ
+2025-12-06 18:02:48.657 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 18:02:48.664 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:02:49.203 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:49.204 error: scanner Port Error: Port is not open
+2025-12-06 18:02:51.207 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:51.209 error: scanner Port Error: Port is not open
+2025-12-06 18:02:53.212 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:53.213 error: scanner Port Error: Port is not open
+2025-12-06 18:02:55.219 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:55.220 error: scanner Port Error: Port is not open
+2025-12-06 18:02:57.233 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:57.234 error: scanner Port Error: Port is not open
+2025-12-06 18:02:59.240 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:02:59.243 error: scanner Port Error: Port is not open
+2025-12-06 18:03:01.254 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:03:01.255 error: scanner Port Error: Port is not open
+2025-12-06 18:03:03.269 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:03:03.270 error: scanner Port Error: Port is not open
+2025-12-06 18:03:05.288 info: scanner:COM8: Port Opened
+2025-12-06 18:03:05.291 info: UI Notified: COM8 connected
+2025-12-06 18:03:12.716 info: New Client Connected : 6sHVk2ddf1Ryn50-AAAb
+2025-12-06 18:03:12.733 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:03:12.747 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:08.343 info: scanner:COM8: Port Opened
+2025-12-06 18:06:08.349 info: UI Notified: COM8 connected
+2025-12-06 18:06:08.542 info: New Client Connected : UFi5kcdkPjvLbCvjAAAD
+2025-12-06 18:06:08.549 info: New Client Connected : fy4rfrXnqDxXx2jqAAAE
+2025-12-06 18:06:08.556 info: New Client Connected : nBboUOzovA6wJ4rHAAAF
+2025-12-06 18:06:08.572 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:08.573 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:08.575 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:08.579 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:08.589 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:08.594 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:22.900 info: scanner:COM8: Port Opened
+2025-12-06 18:06:22.906 info: UI Notified: COM8 connected
+2025-12-06 18:06:23.028 info: New Client Connected : s4bzA6NvsqmbEh_FAAAC
+2025-12-06 18:06:23.032 info: New Client Connected : S-0p8X68gMPFUSsmAAAD
+2025-12-06 18:06:23.057 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:23.059 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:23.062 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:23.069 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:23.511 info: New Client Connected : n3D3S09HP0YZiNgmAAAF
+2025-12-06 18:06:23.526 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:23.530 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:24.326 info: New Client Connected : W6lVj2bFjJ1kEw_eAAAH
+2025-12-06 18:06:24.337 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:24.340 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:30.298 info: New Client Connected : F_WAN7-E8PWCixfMAAAJ
+2025-12-06 18:06:30.312 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:30.321 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:42.389 info: scanner:COM8: Port Opened
+2025-12-06 18:06:42.394 info: UI Notified: COM8 connected
+2025-12-06 18:06:42.536 info: New Client Connected : lQL59Me1Sx_nYHe8AAAB
+2025-12-06 18:06:42.557 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:42.563 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:43.507 info: New Client Connected : ekATqPmCJ3FfRSkSAAAE
+2025-12-06 18:06:43.511 info: New Client Connected : wFVF-tXFJf7wXd3jAAAF
+2025-12-06 18:06:43.519 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:43.523 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:43.526 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:43.528 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:49.982 info: scanner:COM8: Port Opened
+2025-12-06 18:06:49.986 info: UI Notified: COM8 connected
+2025-12-06 18:06:50.571 info: New Client Connected : 3HHSj8BgcxinqQulAAAD
+2025-12-06 18:06:50.580 info: New Client Connected : 7U4jFxpZblDxckVVAAAE
+2025-12-06 18:06:50.596 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:50.599 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:50.606 info: New Client Connected : 3AXGh-WLrLiyfPN2AAAF
+2025-12-06 18:06:50.613 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:50.619 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:06:50.625 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:06:50.641 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:10:36.711 info: New Client Connected : qK_t-3Wxif-EjvbhAAAH
+2025-12-06 18:10:36.723 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:10:36.726 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:10:40.957 info: New Client Connected : U2Zc0ckABWp1GCeuAAAJ
+2025-12-06 18:10:40.969 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:10:40.972 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:10:50.244 info: New Client Connected : _PBFJqu1m5NKusgkAAAL
+2025-12-06 18:10:50.252 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:10:50.262 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:11:43.098 info: scanner:COM8: Port Opened
+2025-12-06 18:11:43.103 info: UI Notified: COM8 connected
+2025-12-06 18:11:43.300 info: New Client Connected : Yqub6qJ7fK3aPD2BAAAD
+2025-12-06 18:11:43.307 info: New Client Connected : 6goObsp3gsPWs2GIAAAE
+2025-12-06 18:11:43.325 info: New Client Connected : NLWcDmTCMRof_JL2AAAF
+2025-12-06 18:11:43.330 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:11:43.331 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:11:43.338 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:11:43.343 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:11:43.346 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:11:43.349 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:00.589 info: scanner:COM8: Port Opened
+2025-12-06 18:12:00.594 info: UI Notified: COM8 connected
+2025-12-06 18:12:00.747 info: New Client Connected : lWiuYaf-ZpzIE_68AAAD
+2025-12-06 18:12:00.768 info: New Client Connected : ami0nvikkSNKFlP3AAAE
+2025-12-06 18:12:00.779 info: New Client Connected : eInqlWIj1p0wrl3NAAAF
+2025-12-06 18:12:00.783 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:12:00.785 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:12:00.790 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:00.793 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:00.799 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:00.803 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:12:01.505 info: New Client Connected : iSIb1NxFAt8hoJNuAAAH
+2025-12-06 18:12:01.520 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:01.525 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:12:08.594 info: scanner:COM8: Port Closed
+2025-12-06 18:12:08.602 info: UI Notified: COM8 disconnected
+2025-12-06 18:12:10.631 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:10.634 error: scanner Port Error: Port is not open
+2025-12-06 18:12:10.967 info: New Client Connected : YVtVhT_FoLgK5AHPAAAJ
+2025-12-06 18:12:10.974 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 18:12:10.978 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:12.639 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:12.640 error: scanner Port Error: Port is not open
+2025-12-06 18:12:14.654 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:14.655 error: scanner Port Error: Port is not open
+2025-12-06 18:12:16.670 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:16.671 error: scanner Port Error: Port is not open
+2025-12-06 18:12:18.676 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:18.677 error: scanner Port Error: Port is not open
+2025-12-06 18:12:20.694 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:20.695 error: scanner Port Error: Port is not open
+2025-12-06 18:12:22.708 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:22.709 error: scanner Port Error: Port is not open
+2025-12-06 18:12:24.720 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:24.721 error: scanner Port Error: Port is not open
+2025-12-06 18:12:26.729 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:26.730 error: scanner Port Error: Port is not open
+2025-12-06 18:12:28.037 info: New Client Connected : 9xlN5Kp5LsnRK363AAAL
+2025-12-06 18:12:28.049 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:12:28.054 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 18:12:28.730 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:28.731 error: scanner Port Error: Port is not open
+2025-12-06 18:12:30.739 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 18:12:30.740 error: scanner Port Error: Port is not open
+2025-12-06 18:12:32.770 info: scanner:COM8: Port Opened
+2025-12-06 18:12:32.772 info: UI Notified: COM8 connected
+2025-12-06 18:13:02.894 info: scanner:COM8: Port Opened
+2025-12-06 18:13:02.899 info: UI Notified: COM8 connected
+2025-12-06 18:13:03.043 info: New Client Connected : f8tviVt_saAY6rJpAAAB
+2025-12-06 18:13:03.064 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:03.070 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:03.509 info: New Client Connected : aAL4Ywn_pu9Z16u3AAAE
+2025-12-06 18:13:03.516 info: New Client Connected : e031Stz44RED2VyzAAAF
+2025-12-06 18:13:03.519 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:03.525 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:03.528 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:03.533 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:05.512 info: scanner:COM8: Port Opened
+2025-12-06 18:13:05.517 info: UI Notified: COM8 connected
+2025-12-06 18:13:05.785 info: New Client Connected : RJYc_YUnFl8CZLgXAAAC
+2025-12-06 18:13:05.799 info: New Client Connected : yymYxayrZ7Eea6jgAAAD
+2025-12-06 18:13:05.804 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:05.809 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:05.817 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:05.826 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:06.526 info: New Client Connected : 9dAdLSS0eK6HSX1QAAAF
+2025-12-06 18:13:06.536 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:06.545 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:08.200 info: scanner:COM8: Port Opened
+2025-12-06 18:13:08.205 info: UI Notified: COM8 connected
+2025-12-06 18:13:08.531 info: New Client Connected : 33OM93K0k8CRz5m0AAAC
+2025-12-06 18:13:08.559 info: New Client Connected : rT9S7K4J3dAaTGC5AAAE
+2025-12-06 18:13:08.584 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:08.592 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:08.621 info: New Client Connected : lKHR1sIGd-CzdX6oAAAF
+2025-12-06 18:13:08.639 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:08.649 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:08.652 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:08.656 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:19.228 info: scanner:COM8: Port Opened
+2025-12-06 18:13:19.232 info: UI Notified: COM8 connected
+2025-12-06 18:13:19.532 info: New Client Connected : VGiw2XH_ywn3Z8zKAAAD
+2025-12-06 18:13:19.545 info: New Client Connected : 4bSJ6o-9TW3LujUgAAAE
+2025-12-06 18:13:19.554 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:19.564 info: New Client Connected : jD_twmgzm8UPqlfaAAAF
+2025-12-06 18:13:19.568 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:19.570 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:19.575 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:13:19.578 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:13:19.585 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:40:26.986 info: scanner:COM8: Port Closed
+2025-12-06 18:40:27.037 info: UI Notified: COM8 disconnected
+2025-12-06 18:40:28.558 info: New Client Connected : Jhn4NieMJKMrU2tJAAAH
+2025-12-06 18:40:28.568 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:40:28.625 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:40:29.075 info: scanner:COM8: Port Opened
+2025-12-06 18:40:29.078 info: UI Notified: COM8 connected
+2025-12-06 18:40:29.519 info: New Client Connected : y6Nr7L5I6S97EtOiAAAK
+2025-12-06 18:40:29.524 info: New Client Connected : PfI9eMUo3RCoxJ-FAAAL
+2025-12-06 18:40:29.527 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:40:29.531 info: Sent live ports to client: COM4,COM6,COM8,COM3,COM7
+2025-12-06 18:40:29.538 info: Event : test , Message : {"test":"ok"}
+2025-12-06 18:40:29.542 info: Event : test , Message : {"test":"ok"}
+2025-12-06 20:00:04.901 info: scanner:COM8: Port Closed
+2025-12-06 20:00:05.023 info: UI Notified: COM8 disconnected
+2025-12-06 20:00:07.085 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 20:00:07.091 error: scanner Port Error: Port is not open
+2025-12-06 20:00:07.728 info: New Client Connected : BMaiGfm0a7fxxFlsAAAP
+2025-12-06 20:00:07.735 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 20:00:07.754 info: New Client Connected : I05h5LlBsCnS4zUVAAAQ
+2025-12-06 20:00:07.760 info: New Client Connected : E71dZOfW_9d7vSZPAAAR
+2025-12-06 20:00:07.764 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 20:00:07.768 info: Sent live ports to client: COM4,COM6,COM3,COM7
+2025-12-06 20:00:07.791 info: Event : test , Message : {"test":"ok"}
+2025-12-06 20:00:07.822 info: Event : test , Message : {"test":"ok"}
+2025-12-06 20:00:07.827 info: Event : test , Message : {"test":"ok"}
+2025-12-06 20:00:09.104 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 20:00:09.104 error: scanner Port Error: Port is not open
+2025-12-06 20:00:11.118 error: scanner:COM8: Port Opening Error: Opening COM8: File not found
+2025-12-06 20:00:11.118 error: scanner Port Error: Port is not open

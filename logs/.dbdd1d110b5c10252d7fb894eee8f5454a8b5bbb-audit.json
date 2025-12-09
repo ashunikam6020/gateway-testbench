@@ -1,0 +1,35 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "C:\\Users\\eZee\\Desktop\\gateway-testbench\\logs\\.dbdd1d110b5c10252d7fb894eee8f5454a8b5bbb-audit.json",
+    "files": [
+        {
+            "date": 1764825707847,
+            "name": "C:\\Users\\eZee\\Desktop\\gateway-testbench\\logs\\app-2025-12-04.log",
+            "hash": "a3b8e9f82948297595ae919bc1b746d37364e4b764c7ba70d3897edf0c4b08b1"
+        },
+        {
+            "date": 1764911501716,
+            "name": "C:\\Users\\eZee\\Desktop\\gateway-testbench\\logs\\app-2025-12-05.log",
+            "hash": "5903fd05d254ff4b7a34d62e1b23bc52452380aab0ec0a63906c3c46947bf7d4"
+        },
+        {
+            "date": 1764979756372,
+            "name": "C:\\Users\\eZee\\Desktop\\gateway-testbench\\logs\\app-2025-12-06.log",
+            "hash": "5c962984cab62c0dc45ee7b70f7c38365b752326d8be6b5e5ca340f1e73556af"
+        },
+        {
+            "date": 1765059048063,
+            "name": "C:\\Users\\eZee\\Desktop\\gateway-testbench\\logs\\app-2025-12-07.log",
+            "hash": "65b66ac05e54571c758a57314403c30051aa5704ae673cd2025151bc416222df"
+        },
+        {
+            "date": 1765169773209,
+            "name": "C:\\Users\\eZee\\Desktop\\gateway-testbench\\logs\\app-2025-12-08.log",
+            "hash": "b9f84ef2cbc0c799104db253ecb0f4999bc02e54502c715c1de7273fdea66dec"
+        }
+    ],
+    "hashType": "sha256"
+}

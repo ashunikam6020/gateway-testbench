@@ -1,0 +1,183 @@
+/* REMOVE SCROLLBAR */
+html, body {
+    height: 100%;
+    overflow: hidden;
+    margin: 0;
+    font-family: Arial;
+    background: #f4f4f4;
+}
+
+/* NAVBAR */
+.navbar {
+    background: #1565c0;
+    padding: 12px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navbar a {
+    margin-right: 20px;
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* PAGE LAYOUT */
+.container {
+    padding: 20px;
+    overflow: hidden;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    margin: 12px 0;
+}
+
+.left-box {
+    width: 45px;
+    height: 40px;
+    background: #3F73C5;
+    margin-right: 20px;
+    border-radius: 5px;
+}
+
+.label {
+    width: 120px;
+    font-size: 20px;
+    margin-right: 20px;
+}
+
+/* MAIN STATUS BOX */
+.status {
+    width: 160px;
+    height: 35px;
+    background: #dcdcdc;
+    border: 1px solid #777;
+    color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    border-radius: 5px;
+}
+.status-pass {
+    background: green !important;
+    color: white !important;
+}
+.status-fail {
+    background: red !important;
+    color: white !important;
+}
+.status-default {
+    background: gray !important;
+    color: black !important;
+}
+
+/* INPUT/OUTPUT BAR GRID */
+.bar-main-box {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.bar-group {
+    display: flex;
+    gap: 6px;
+}
+
+/* .bar {
+    width: 20px;
+    height: 40px;
+    background: red;
+    border-radius: 4px;
+} */
+
+/* BUTTONS */
+.btn {
+    padding: 10px 20px;
+    border: none;
+    background: #1976d2;
+    color: white;
+    cursor: pointer;
+    border-radius: 5px;
+}
+.btn.dark {
+    background: #263238;
+}
+
+/* COM BUTTON */
+#comBtn {
+    padding: 8px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.com-btn-green {
+    background-color: #2ecc71 !important;
+    color: white !important;
+}
+.com-btn-red {
+    background-color: #e74c3c !important;
+    color: white !important;
+}
+
+/* I/O BUTTON STYLE */
+.io-btn {
+    width: 45px;
+    height: 45px;
+    border: none;
+    background: red;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.io-btn.pass { background: #28a745 !important; }
+.io-btn.fail { background: #e60000 !important; }
+.io-btn.neutral { background: #cccccc !important; }
+
+/* 3-COLUMN FIXED GRID */
+.input-output-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.column {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+/* PHOTO-UI GRID */
+.photo-ui {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin: 30px;
+}
+/* 8-BAR INPUT & OUTPUT */
+#INPUT.bar-group,
+#OUTPUT.bar-group,
+#INPUT .bar-group,
+#OUTPUT .bar-group {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    gap:2px;
+    margin-left: 0px;
+}
+
+.bar {
+    width: 28px;
+    height:25px;
+    background: grey;
+    border-radius: 4px;
+}

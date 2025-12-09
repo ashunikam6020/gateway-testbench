@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Report</title>
+    <link rel="stylesheet" href="/stylesheets/style.css">
+</head>
+<body>
+
+<%- include("partials/header") %>
+
+<div class="container">
+
+    <div class="row">
+        <input type="date" class="date-input" id="fromDate">
+        <input type="date" class="date-input" id="toDate">
+
+        <button class="btn" onclick="getReports()">Get Reports</button>
+        <button class="btn dark" onclick="downloadExcel()">Download Excel</button>
+    </div>
+
+</div>
+
+<script>
+    function getReports() {
+        const from = document.getElementById("fromDate").value;
+        const to = document.getElementById("toDate").value;
+
+        if (!from || !to) {
+            alert("Please select both dates!");
+            return;
+        }
+
+        alert("Fetching reports from " + from + " to " + to);
+    }
+
+    function downloadExcel() {
+        const from = document.getElementById("fromDate").value;
+        const to = document.getElementById("toDate").value;
+
+        if (!from || !to) {
+            alert("Select both dates before downloading Excel!");
+            return;
+        }
+
+        alert("Downloading Excel report...");
+    }
+</script>
+
+</body>
+</html>

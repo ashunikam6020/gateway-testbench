@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Run</title>
+
+    <link rel="stylesheet" href="/stylesheets/style.css">
+    <link rel="stylesheet" href="/stylesheets/index.css">
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="/javascripts/client.js"></script>
+    <script src="/javascripts/indexclient.js"></script>
+</head>
+
+<body>
+
+<%- include("partials/header") %>
+
+<div class="mac-com-container">
+    <div>
+        <label>MAC</label><br>
+        <input type="text" id="mac_input" placeholder="MAC" readonly>
+        
+    </div>
+
+    <button id="comBtn" class="com-btn-red">COM</button>
+</div>
+
+<br><br>
+
+<!-- ================= 3 COLUMN UI ================= -->
+<div class="photo-ui">
+
+    <!-- ========== COLUMN 1 ========== -->
+    <div>
+
+        <div class="row" onclick="allbutton()">
+            <div class="left-box"></div>
+            <div class="label">ALL</div>
+            <div id="ALL_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="wsbutton()">
+            <div class="left-box"></div>
+            <div class="label">WS</div>
+            <div id="WS_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="pcf1button()">
+            <div class="left-box"></div>
+            <div class="label">PCF1</div>
+            <div id="PCF1_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="pcf2button()">
+            <div class="left-box"></div>
+            <div class="label">PCF2</div>
+            <div id="PCF2_status" class="status grey"></div>
+        </div>
+
+        <!-- <div class="row" onclick="inputbutton()">
+            <div class="left-box"></div>
+            <div class="label">INPUT</div>
+            <div id="INPUT" class="bar-group">
+        <div class="bar" id="input_1"></div>
+        <div class="bar" id="input_2"></div>
+        <div class="bar" id="input_3"></div>
+        <div class="bar" id="input_4"></div>
+        <div class="bar" id="input_5"></div>
+        <div class="bar" id="input_6"></div>
+        <div class="bar" id="input_7"></div>
+        <div class="bar" id="input_8"></div>
+    </div>
+        </div> -->
+        <div class="row" onclick="ethernetbutton()">
+            <div class="left-box"></div>
+            <div class="label">ETHERNET</div>
+            <div id="ETHERNET_status" class="status grey"></div>
+        </div>
+
+    </div>
+
+    <!-- ========== COLUMN 2 ========== -->
+    <div>
+
+        <div class="row" onclick="outputbutton()">
+            <div class="left-box"></div>
+            <div class="label">OUTPUT</div>
+           <div id="output" class="bar-group">
+        <div class="bar" id="output_1"></div>
+        <div class="bar" id="output_2"></div>
+        <div class="bar" id="output_3"></div>
+        <div class="bar" id="output_4"></div>
+        <div class="bar" id="output_5"></div>
+        <div class="bar" id="output_6"></div>
+        <div class="bar" id="output_7"></div>
+        <div class="bar" id="output_8"></div>
+    </div>
+        </div>
+         <div class="row" onclick="inputbutton()">
+            <div class="left-box"></div>
+            <div class="label">INPUT</div>
+            <div id="input" class="bar-group">
+        <div class="bar" id="input_1"></div>
+        <div class="bar" id="input_2"></div>
+        <div class="bar" id="input_3"></div>
+        <div class="bar" id="input_4"></div>
+        <div class="bar" id="input_5"></div>
+        <div class="bar" id="input_6"></div>
+        <div class="bar" id="input_7"></div>
+        <div class="bar" id="input_8"></div>
+    </div>
+        </div>
+
+        <div class="row" onclick="rs485button()">
+            <div class="left-box"></div>
+            <div class="label">RS485</div>
+            <div id="RS485_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="rs232button()">
+            <div class="left-box"></div>
+            <div class="label">RS232</div>
+            <div id="RS232_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="rtcbutton()">
+            <div class="left-box"></div>
+            <div class="label">RTC</div>
+            <div id="RTC_status" class="status grey"></div>
+        </div>
+
+        <!-- <div class="row" onclick="ethernetbutton()">
+            <div class="left-box"></div>
+            <div class="label">ETHERNET</div>
+            <div id="ETH_status" class="status grey"></div>
+        </div> -->
+
+    </div>
+
+    <!-- ========== COLUMN 3 ========== -->
+    <div>
+
+        <div class="row" onclick="mqttbutton()">
+            <div class="left-box"></div>
+            <div class="label">MQTT</div>
+            <div id="MQTT_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="wifibutton()">
+            <div class="left-box"></div>
+            <div class="label">WIFI</div>
+            <div id="WIFI_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="macbutton()">
+            <div class="left-box"></div>
+            <div class="label">MAC</div>
+            <div id="MAC_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="rgbbutton()">
+            <div class="left-box"></div>
+            <div class="label">RGB</div>
+            <div id="RGB_status" class="status grey"></div>
+        </div>
+
+        <div class="row" onclick="pcf3button()">
+            <div class="left-box"></div>
+            <div class="label">PCF3</div>
+            <div id="PCF3_status" class="status grey"></div>
+        </div>
+        <!-- <div id="ALL_status" class="status grey"></div>
+<div id="WS_status" class="status grey"></div> -->
+
+
+    </div>
+
+</div>
+
+</body>
+</html>
