@@ -106,4 +106,5 @@ class SerialManager extends EventEmitter {
 const DeviceManager = new SerialManager(3, 'scanner', 2000, '#', 7);
 DeviceManager.initialize('COM8', 115200,);
 
+
 export { DeviceManager };

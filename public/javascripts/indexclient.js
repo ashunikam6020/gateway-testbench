@@ -1,4 +1,4 @@
-// -------------------- SOCKET CONNECT --------------------
+
 var socket = io.connect();
 
 socket.on('connect', function () {
@@ -44,16 +44,17 @@ function updateTestUI(testName, status, message) {
     }
     
 
+
     // ---------- CASE 2: 8-BAR INPUT / OUTPUT ----------
     const barGroup = document.querySelector(`#${upperName}.bar-group, #${upperName} .bar-group`);
 
     if (barGroup && Array.isArray(status)) {
         const bars = barGroup.querySelectorAll(".bar");
 
-        bars.forEach((bar, i) => {
+        bars.forEach((bar,i) => {
             if (status[i] === PASS) {
                 bar.style.backgroundColor = "green";
-            } else if (status[i] === FAIL || status[i] === INVALID_COMMAND) {
+            } else if (status[i] === FAIL) {
                 bar.style.backgroundColor = "red";
             } else {
                 bar.style.backgroundColor = "grey";
@@ -80,7 +81,7 @@ function sendCommand(buttonName) {
 }
 
 const commands = [
-    "all","ws","pcf1","pcf2","input","output",
+    "all","scanner","pcf1","pcf2","input","output",
     "rs485","rs232","rtc","ethernet",
     "mqtt","mac","rgb","wifi","pcf3"
 ];
@@ -110,4 +111,4 @@ function setComStatus(isConnected, portName) {
         btn.classList.add("com-btn-red");
         btn.innerText = portName || "Disconnected";
     }
-}
+}     

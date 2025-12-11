@@ -2,19 +2,20 @@ const logger = require('../utils/logger');
 const { DeviceManager } = require('../devices/serialManager');
 const { SerialPort } = require('serialport');
 
-let mainsocket;
+let mainsocket = null;
 let allowResponse = false;
+
 let device_status = 'disconnected';
 let device_port = null;
-// ------------------ LIVE PORT LIST ---------------    ---
+
+// ------------------ LIVE PORT LIST ------------------
 async function sendLiveport(socket) {
     try {
         const ports = await SerialPort.list();
-        let portNames = ports.map(port => port.path);
+        const portNames = ports.map(p => p.path);
 
         socket.emit('live_ports', JSON.stringify({ ports: portNames }));
         logger.appLogger.log('info', 'Sent live ports to client: ' + portNames);
-
     } catch (error) {
         logger.appLogger.log('error', 'Error fetching serial ports: ' + error.message);
     }
@@ -30,20 +31,23 @@ function ProcessSocket(socket) {
 
     sendLiveport(socket);
 
-
     // -------- BUTTON COMMAND --------
     socket.on('command', (msg) => {
-
         logger.appLogger.log('info', 'Event : command , Message : ' + msg);
 
         allowResponse = true;
 
-        msg = JSON.parse(msg);
+        try {
+            msg = JSON.parse(msg);
+        } catch (e) {
+            logger.appLogger.log('warn', 'Invalid JSON in command: ' + msg);
+            return;
+        }
 
         const commands = {
             all: '$,ALL,1,#',
             output: '$,OUTPUT,1,#',
-            ws: '$,WS,1,#',
+            scanner: '$,SCANNER,1,#',
             pcf1: '$,PCF1,1,#',
             pcf2: '$,PCF2,1,#',
             input: '$,INPUT,1,#',
@@ -65,36 +69,34 @@ function ProcessSocket(socket) {
         }
     });
 
-
     // -------- TEST EVENT --------
     socket.on('test', (msg) => {
         logger.appLogger.log('info', 'Event : test , Message : ' + msg);
         try { JSON.parse(msg); } catch (e) {
-            logger.appLogger.log('warn', 'Invalid JSON in test message: ' + msg);
+            logger.appLogger.log('warn', 'Invalid JSON in test: ' + msg);
         }
     });
-    if (mainsocket) {
-        mainsocket.emit("serial_status", { 
-            status: device_status,
-            port: device_port
-            });
-    }
+
+    // Send current status to UI
+    socket.emit("serial_status", {
+        status: device_status,
+        port: device_port
+    });
 }
 
 
 
 // ------------------ SERIAL DATA EVENT ------------------
 DeviceManager.on('devicedata', (data) => {
-
     logger.appLogger.log('info', `Serial Data Received: ${data}`);
 
     let clean = data.replace(/\$|\<|\>/g, '').trim();
     let split = clean.split(',');
 
     let response = {
-        test: split[1],
-        status: split[2],
-        message: split[3]
+        test: split[1] || "",
+        status: split[2] || "",
+        message: split[3] || ""
     };
 
     if (mainsocket) {
@@ -103,46 +105,44 @@ DeviceManager.on('devicedata', (data) => {
 });
 
 
-// ------------------ DEVICE CONNECT ------------------
+
+// ------------------ DEVICE CONNECT EVENT ------------------
 DeviceManager.on("port-open", (port) => {
     device_status = 'connected';
     device_port = port;
+
     console.log(`Device Manager: ${port} connected`);
-let status = 'connected';
-    let status1 = { 
-        status,
+
+    let statusObj = {
+        status: "connected",
         port
     };
-    console.log("Notifying UI:", status1);
+
     if (mainsocket) {
-        mainsocket.emit("serial_status", status1);
+        mainsocket.emit("serial_status", statusObj);
     }
 
-    logger.appLogger.log(
-        "info",
-        `UI Notified: ${port} connected`
-    );
+    logger.appLogger.log("info", `UI Notified: ${port} connected`);
 });
 
 
-// ------------------ DEVICE DISCONNECT ------------------
+
+// ------------------ DEVICE DISCONNECT EVENT ------------------
 DeviceManager.on("port-close", (port) => {
     console.log("Port disconnected:", port);
+
     device_port = null;
     device_status = 'disconnected';
+
     if (mainsocket) {
-        mainsocket.emit("serial_status", { 
+        mainsocket.emit("serial_status", {
             status: "disconnected",
             port
         });
     }
 
-    logger.appLogger.log(
-        "info",
-        `UI Notified: ${port} disconnected`
-    );
+    logger.appLogger.log("info", `UI Notified: ${port} disconnected`);
 });
-
 
 
 module.exports = { ProcessSocket };
